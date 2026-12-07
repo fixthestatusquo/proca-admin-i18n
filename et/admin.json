@@ -36,7 +36,7 @@
     "contact": "Kontakt",
     "contactSupport": "kontakttugi",
     "copied": "Kopeeritud!",
-    "copy": "Kopeeri lõikelauale",
+    "copy": "Kopeeri",
     "country": "Riik",
     "countryHelper": "Aitab meil kaardistada meie toetajate levikut",
     "countryRequired": "Riik on nõutav",
@@ -83,12 +83,12 @@
         "json_help": "JSON-vorming täiustatud integratsioonide jaoks.",
         "keyLabel": "Laadige dekrüpteerimisvõtmeid",
         "key_help": "Kui teie andmed on krüpteeritud, laadige krüpteerimisvõti enne eksportimist.",
-        "title": "Liikmeandmete eksportimine"
+        "title": "Liikmete andmete allalaadimine"
     },
     "extend": "Pikendamise taotlus",
     "extensionHint": "Klõpsates REQUEST EXTENSION avab teie e-posti klient eeltäidetud sõnumiga. Võite vabalt lisada mis tahes konteksti, kuid palun jätke kampaania nimi ja soovitud kuupäev, et me saaksime teie taotlust töödelda.",
     "externalPartner": "ainult välised partnerid",
-    "extraSupporters": "Täiendavad toetajad",
+    "extraSupporters": "Offline- või välised toetajad",
     "format": "Vorming",
     "hasSupporters": "On toetajad",
     "invalidUrl": "Palun sisestage kehtiv URL",
@@ -145,7 +145,7 @@
     "noPartnersMatch": "Ükski partner ei vasta valitud filtritele.",
     "onboarding": {
         "done": "Saate e-posti teel kinnituse. Saate juba oma veebisaidil <1>laiendi testversiooni </1> sisse põimida.",
-        "embargo": "Embargo",
+        "embargo": "Kinnitan, et kampaaniamaterjalid on kuni edasise teatamiseni rangelt avaldamiskeelu all. Nõustun, et ma neid materjale oma organisatsiooni väliste isikutega EI JAGA.",
         "embargoHelper": "Tunnistan, et kampaaniamaterjalid on kuni edasise teatamiseni rangelt keelatud. Nõustun, et ma EI JAGA neid materjale kellelegi väljaspool minu organisatsiooni.",
         "intro": "Et suurendada meie mõju, vajame laiaulatuslikku koalitsiooni ja me püüdsime teha selle nii lihtsaks kui võimalik, et te saaksite sellega liituda.",
         "login": "Registreerige end kasutajaks või logige sisse oma sotsiaalmeedia kasutajatunnustega või oma e-posti aadressiga. Tegemist on teie isikliku kontoga, pärast registreerimist saate luua oma organisatsiooni.",
