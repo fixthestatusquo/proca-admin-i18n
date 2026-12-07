@@ -34,7 +34,7 @@
     "contact": "Kontakt",
     "contactSupport": "Kontakt support",
     "copied": "Kopieret!",
-    "copy": "Kopier til udklipsholder",
+    "copy": "Kopier",
     "country": "Land",
     "countryHelper": "Hjælper os med at kortlægge vores supporteres spredning",
     "countryRequired": "Land er påkrævet",
@@ -81,7 +81,7 @@
         "json_help": "JSON-format til avancerede integrationer.",
         "keyLabel": "Indlæs dekrypteringsnøgler",
         "key_help": "Hvis dine data er krypterede, skal du indlæse krypteringsnøglen før eksport.",
-        "title": "Eksporter medlemsdata"
+        "title": "Download medlemsdata"
     },
     "extend": "Anmodning om forlængelse",
     "extensionHint": "Hvis du klikker på REQUEST EXTENSION, åbnes din e-mailklient med en forudfyldt besked. Du er velkommen til at tilføje en kontekst, men husk kampagnens navn og den ønskede dato, så vi kan behandle din anmodning.",
@@ -143,7 +143,7 @@
     "noPartnersMatch": "Ingen partnere matcher de valgte filtre.",
     "onboarding": {
         "done": "Du vil modtage en bekræftelse via e-mail. Du kan allerede indlejre en testversion af <1>widgeten på din hjemmeside</1>.",
-        "embargo": "Embargo",
+        "embargo": "Jeg bekræfter, at kampagnematerialet er underlagt en streng embargo indtil videre. Jeg forpligter mig til IKKE at dele dette materiale med nogen uden for min organisation.",
         "embargoHelper": "Jeg anerkender, at kampagnematerialet er under streng embargo indtil videre. Jeg accepterer IKKE at DELE disse materialer med nogen uden for min organisation.",
         "intro": "For at øge vores gennemslagskraft har vi brug for en bred koalition, og vi har forsøgt at gøre det så enkelt som muligt for dig at være med.",
         "login": "Registrer dig som bruger, eller log ind med dine oplysninger fra sociale medier eller din e-mail. Det er din personlige konto, og du vil kunne oprette din organisation, når du har registreret dig.",
