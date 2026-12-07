@@ -34,7 +34,7 @@
     "contact": "Ota yhteyttä",
     "contactSupport": "Ota yhteyttä tukeen",
     "copied": "Kopioitu!",
-    "copy": "Kopioi leikepöydälle",
+    "copy": "Kopioi",
     "country": "Maa",
     "countryHelper": "Auttaa meitä kartoittamaan kannattajiemme levinneisyyttä",
     "countryRequired": "Maa vaaditaan",
@@ -81,12 +81,12 @@
         "json_help": "JSON-muodossa kehittyneitä integraatioita varten.",
         "keyLabel": "Lataa salauksen purkuavaimet",
         "key_help": "Jos tiedot on salattu, lataa salausavain ennen vientiä.",
-        "title": "Vie jäsentiedot"
+        "title": "Lataa jäsenten tiedot"
     },
     "extend": "Laajentamispyyntö",
     "extensionHint": "Napsauttamalla REQUEST EXTENSION avautuu sähköpostiohjelmasi ja esitäytetty viesti. Voit vapaasti lisätä mitä tahansa asiayhteyttä, mutta säilytä kampanjan nimi ja pyydetty päivämäärä, jotta voimme käsitellä pyyntöäsi.",
     "externalPartner": "vain ulkoiset kumppanit",
-    "extraSupporters": "Ylimääräiset kannattajat",
+    "extraSupporters": "Offline- tai ulkoiset tukijat",
     "format": "Muotoilu",
     "hasSupporters": "On kannattajia",
     "invalidUrl": "Kirjoita kelvollinen URL-osoite",
@@ -143,7 +143,7 @@
     "noPartnersMatch": "Yksikään kumppani ei vastaa valittuja suodattimia.",
     "onboarding": {
         "done": "Saat vahvistusviestin sähköpostitse. Voit jo upottaa testiversion <1>vimpaimesta verkkosivustollesi</1>",
-        "embargo": "Embargo",
+        "embargo": "Ymmärrän, että kampanjamateriaaleja koskee tiukka julkaisukielto, kunnes toisin ilmoitetaan. Sitoudun olemaan jakamatta näitä materiaaleja kenellekään organisaationi ulkopuolella.",
         "embargoHelper": "Hyväksyn, että kampanjamateriaali on ehdottomasti kielletty toistaiseksi. Suostun siihen, etten jaa näitä materiaaleja kenellekään organisaationi ulkopuoliselle.",
         "intro": "Vaikuttavuuden lisäämiseksi tarvitsemme laajan koalition, ja yritimme tehdä siitä mahdollisimman yksinkertaisen, jotta voit liittyä siihen.",
         "login": "Rekisteröidy käyttäjäksi tai kirjaudu sisään sosiaalisen median tunnuksillasi tai sähköpostiosoitteellasi. Se on henkilökohtainen tilisi, voit perustaa organisaatiosi rekisteröinnin jälkeen.",
