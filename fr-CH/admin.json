@@ -34,7 +34,7 @@
     "contact": "Contact",
     "contactSupport": "Contacter l'assistance",
     "copied": "Copié !",
-    "copy": "Copier dans le presse-papiers",
+    "copy": "Copier",
     "country": "Pays",
     "countryHelper": "Nous aide à cartographier la répartition de nos sympathisants",
     "countryRequired": "Le pays est requis",
@@ -81,7 +81,7 @@
         "json_help": "Format JSON pour les intégrations avancées.",
         "keyLabel": "Charger les clés de décryptage",
         "key_help": "Si vos données sont cryptées, chargez la clé de cryptage avant l'exportation.",
-        "title": "Exporter les données des membres"
+        "title": "Télécharger les données des membres"
     },
     "extend": "Demande de prolongation",
     "extensionHint": "En cliquant sur le bouton DEMANDE DE PROLONGATION, vous ouvrirez votre client de messagerie avec un message prérempli. N'hésitez pas à ajouter du contexte, mais conservez le nom de la campagne et la date demandée afin que nous puissions traiter votre demande.",
