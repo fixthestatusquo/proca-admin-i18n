@@ -46,7 +46,7 @@
         "request": "Penses fer enviaments de correu postal dedicats als teus simpatitzants? També estàs planificant activitats a les xarxes socials, incloent-hi publicitat de pagament?"
     },
     "onboarding": {
-        "embargo": "Embargament",
+        "embargo": "Reconeixo que els materials de la campanya estan estrictament embargats fins a nou avís. D'acordo a NO COMPARTIR aquests materials amb ningú fora de la meva organització.",
         "maillingHelper": "En enviar aquest formulari, accepto que se m'afegeixi a la llista de correu electrònic de l' {{campaign}}. Puc donar-me de baixa en qualsevol moment.",
         "organisation": {
             "crm": "Quin programari de CRM estàs utilitzant?",
@@ -120,7 +120,7 @@
         "json_help": "Format JSON per a integracions avançades.",
         "key_help": "Si les teves dades estan xifrades, carrega la clau de xifratge abans d'exportar.",
         "keyLabel": "Carregar les claus de descifratge",
-        "title": "Exportar dades de membres",
+        "title": "Descarregar les dades dels membres",
         "campaignDefault": "Totes les campanyes",
         "gdprLabel": "RGPD"
     },
@@ -172,7 +172,7 @@
     "contact": "Contacte",
     "contactSupport": "Contacta amb el suport",
     "copied": "Copiat!",
-    "copy": "Còpia al porta-retalls",
+    "copy": "Copia",
     "country": "País",
     "countryRequired": "El país és obligatori",
     "create": "Crea",
@@ -181,7 +181,7 @@
     "downloadCSV": "Descarrega CSV",
     "downloadCSWHelp": "Descarrega les dades dels socis com a CSV. La informació de contacte només està disponible per als socis que s'han incorporat mitjançant URL.",
     "enterOrgUrl": "Introdueix l'URL de la teva organització",
-    "extraSupporters": "Suportadors addicionals",
+    "extraSupporters": "Donants externs o sense connexió",
     "hasSupporters": "Té partidaris",
     "joinedAt": "Des de",
     "countryHelper": "Ens ajuda a cartografiar la distribució dels nostres simpatitzants.",
