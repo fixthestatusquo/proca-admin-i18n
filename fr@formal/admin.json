@@ -34,7 +34,7 @@
     "contact": "Contact",
     "contactSupport": "Contacter l'assistance",
     "copied": "Copié !",
-    "copy": "Copier dans le presse-papiers",
+    "copy": "Copier",
     "country": "Pays",
     "countryHelper": "Nous aide à cartographier la répartition de nos sympathisants",
     "countryRequired": "Le pays est requis",
@@ -143,7 +143,7 @@
     "noPartnersMatch": "Aucun partenaire ne correspond aux filtres sélectionnés.",
     "onboarding": {
         "done": "Vous recevrez un message de confirmation par courrier électronique. Vous pouvez d'ores et déjà intégrer une version test du <1>widget sur votre site web</1>.",
-        "embargo": "Embargo",
+        "embargo": "Je prends acte du fait que les supports de campagne sont soumis à un embargo strict jusqu'à nouvel ordre. Je m'engage à NE PAS PARTAGER ces supports avec quiconque en dehors de mon organisation.",
         "embargoHelper": "Je reconnais que le matériel de campagne fait l'objet d'un embargo strict jusqu'à nouvel ordre. Je m'engage à NE PAS PARTAGER ces documents avec des personnes extérieures à mon organisation.",
         "intro": "Pour accroître notre impact, nous avons besoin d'une large coalition et nous avons essayé de la rendre aussi simple que possible pour que vous puissiez la rejoindre.",
         "login": "Inscrivez-vous en tant qu'utilisateur ou connectez-vous à l'aide de vos identifiants de médias sociaux ou de votre adresse électronique. Il s'agit de votre compte personnel, vous pourrez configurer votre organisation après votre inscription.",
