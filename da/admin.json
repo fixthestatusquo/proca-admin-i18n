@@ -1,140 +1,223 @@
 {
-  "action": {
-    "mail2target": "Mail til målgruppen",
-    "register": "Registrer dig",
-    "share": "Del på sociale medier"
-  },
-  "cancel": "Annuller",
-  "close": "Luk",
-  "createOrg": {
-    "intro": "Det hurtigste er at starte med din organisations twitterkonto (hvis du har flere, så vælg en).",
-    "manual": "Skift til at udfylde detaljerne manuelt",
-    "noTwitter": "Min organisation er ikke på twitter"
-  },
-  "csv": "CSV",
-  "delete": "Sletning",
-  "edit": "Rediger",
-  "export": {
-    "campaignLabel": "Kampagne for at eksportere",
-    "csv_help": "CSV er standardformatet. Brug det, medmindre du specifikt har brug for JSON.",
-    "errorIncomplete": "Der opstod en fejl, CSV-data var ufuldstændige.",
-    "errorPermission": "Du har ikke tilladelse til at eksportere data for denne organisation.",
-    "exportLabel": "Eksport",
-    "exportType": {
-      "activities": "Aktiviteter",
-      "activities_help": "Eksporterer handlinger foretaget af brugere, f.eks. underskrift, deling osv.",
-      "contacts": "Kontaktpersoner",
-      "contacts_help": "Eksporterer kun kontaktoplysninger."
+    "Customise": "Tilpasning",
+    "Fields": "Felter",
+    "Required": "Påkrævet",
+    "Show": "Vis",
+    "Stats": "Statistik",
+    "Switch to fill the details manually": "Skift til at udfylde detaljerne manuelt",
+    "Twitter Account": "Twitter-konto",
+    "Used to fill the details of your organisation": "Bruges til at udfylde oplysninger om din organisation",
+    "Used to pre-fill name, description and logo of your organisation": "Bruges til at forudfylde navn, beskrivelse og logo for din organisation",
+    "View your widget for {{org}}": "Se din widget for {{org}}",
+    "You can register an new organisation to join the coalition": "Du kan registrere en ny organisation til at deltage i koalitionen",
+    "You can update your organisation's details": "Du kan opdatere din organisations oplysninger",
+    "action": {
+        "donate": "Doner",
+        "email": "E-mail",
+        "mail2target": "Mail til målgruppen",
+        "petition": "Andragende",
+        "pledge": "Løfte",
+        "register": "Registrer dig",
+        "share": "Del på sociale medier",
+        "signature": "Underskrift",
+        "twitter_click": "Tweet til målgruppen"
     },
-    "exporting": "Eksport",
-    "exportingWithCount": "Eksport af {{count}}...",
-    "exportingWithErrors": "(ingen nøgle til {{count}} handlinger)",
-    "gdpr": {
-      "double_opt_in": "Dobbelt opt-in",
-      "double_opt_in_help": "Supportere, der bekræftede deres deltagelse via e-mail-bekræftelses-URL",
-      "opt_in": "Vælg ind",
-      "opt_in_help": "Tilhængere, der valgte opt-on på en widget (\"Ja, jeg vil gerne modtage e-mails\"-radioknappen)",
-      "opt_out": "Meld dig ud",
-      "opt_out_help": "Supportere, der ikke ønsker at modtage nyhedsbreve (\"Nej, jeg ønsker ikke at modtage e-mails\"-radioknappen i widgeten eller opt-out-URL'en i e-mailen."
-    },
-    "gdprLabel": "GDPR",
-    "json_help": "JSON-format til avancerede integrationer.",
-    "keyLabel": "Indlæs dekrypteringsnøgler",
-    "key_help": "Hvis dine data er krypterede, skal du indlæse krypteringsnøglen før eksport.",
-    "title": "Eksporter medlemsdata"
-  },
-  "externalPartner": "kun eksterne partnere",
-  "format": "Format",
-  "invite": {
-    "another": "Inviter et andet teammedlem",
+    "actions": "Handlinger",
+    "activePartners": "Aktive partnere",
+    "activePartners.tooltip": "Antal partnerorganisationer med mere end 20 støtter",
+    "addPetition": "Tilføj underskriftsindsamling",
+    "all": "Alle",
+    "campaignFromTemplate": "Tilføj kampagne fra skabelon",
+    "campaignsPageTitle": "Kampagner, du administrerer eller er partner i",
+    "cancel": "Annuller",
+    "close": "Luk",
+    "contact": "Kontakt",
+    "contactSupport": "Kontakt support",
     "copied": "Kopieret!",
-    "copy": "Kopier invitationens URL",
-    "default": "Du er inviteret til at tilmelde dig {{org}} -kontoen på Fix the Status Quo-dashboardet.\n\nDenne invitation er gyldig i de næste 24 timer. Accepter den venligst så hurtigt som muligt.\n\nVi er glade for at have dig med om bord!",
-    "emailHelper": "Vi sender en invitationsmail med et link, så du kan tilmelde dig med det samme.",
-    "messageLabel": "Personlig besked til den inviterede",
-    "required": "E-mail-adresse er påkrævet",
-    "roleLabel": "Vælg godkendelsesniveau",
-    "roles": {
-      "campaigner": {
-        "description": "Kan se og administrere handlinger, supportere og kampagnedata. Kan ikke ændre organisationsindstillinger eller eksportere data.",
-        "label": "Kampagnemager"
-      },
-      "coordinator": {
-        "description": "Kan se supporterdata, men kan ikke oprette kampagner eller administrere indstillinger eller eksportere data.",
-        "label": "Koordinator"
-      },
-      "owner": {
-        "description": "Fuld administrativ adgang. Kan administrere alt, inklusive indstillinger, kampagner, eksport og kryptering.",
-        "label": "Ejer"
-      },
-      "translator": {
-        "description": "Rediger kampagnetekst",
-        "label": "Oversætter"
-      }
+    "copy": "Kopier til udklipsholder",
+    "country": "Land",
+    "countryHelper": "Hjælper os med at kortlægge vores supporteres spredning",
+    "countryRequired": "Land er påkrævet",
+    "create": "Opret",
+    "createOrg": {
+        "intro": "Det hurtigste er at starte med din organisations twitterkonto (hvis du har flere, så vælg en).",
+        "manual": "Skift til at udfylde detaljerne manuelt",
+        "noTwitter": "Min organisation er ikke på twitter"
     },
-    "sent": "Invitation sendt til {{email}}",
-    "sentInstructions": "Du kan også dele nedenstående link direkte:",
-    "subject": "Invitation til at deltage i {{org}} på Fix the Status Quo-dashboardet",
-    "title": "Inviter til at deltage {{org}}",
-    "tooltip": "Bemærk: Kun 'ejer' vil kunne eksportere supporterdata.",
-    "translator": "Hej,\n\nVi kontakter dig for at invitere dig til at samarbejde om at oversætte og finpudse et kampagnebrev til dit land. Din forståelse af den lokale politiske kontekst vil være værdifuld - ikke kun i oversættelsen, men også for at sikre, at budskabet vækker genklang hos støtterne.\n\nBrevet er struktureret i flere sektioner, hver med flere varianter. Støtterne vil modtage tilfældigt sammensatte versioner for at maksimere engagementet og undgå at blive afvist af modtagerne.\n\nSå snart du har accepteret invitationen, vil du kunne få adgang til brevet [her]({{location}}). **Glem ikke at gemme, når du har foretaget dine ændringer!**\n\nNår dine bidrag er færdige, bedes du give os og koordinatoren besked, så vi kan implementere opdateringerne.\n\nVi sætter pris på din tid og ekspertise - dette er en fælles indsats for at styrke kampagnens gennemslagskraft.\n\n**For en sikkerheds skyld udløber dit link til invitationen om 24 timer.",
-    "translatorTitle": "Invitation til at deltage i {{org}} som oversætter"
-  },
-  "join": {
-    "goal": "Hvor mange mennesker forventer du vil handle via din hjemmeside?",
-    "goalHelper": "Dette gæt vil kun blive set af koordinatoren ... og vi ved, at det er svært at estimere",
-    "request": "Planlægger du en dedikeret mailing til dine støtter? Planlægger du også aktiviteter på de sociale medier, herunder betalt annoncering?",
-    "requestHelper": "for at hjælpe os med at planlægge denne kampagne"
-  },
-  "json": "JSON",
-  "onboarding": {
-    "done": "Du vil modtage en bekræftelse via e-mail. Du kan allerede indlejre en testversion af <1>widgeten på din hjemmeside</1>.",
-    "intro": "For at øge vores gennemslagskraft har vi brug for en bred koalition, og vi har forsøgt at gøre det så enkelt som muligt for dig at være med.",
-    "login": "Registrer dig som bruger, eller log ind med dine oplysninger fra sociale medier eller din e-mail. Det er din personlige konto, og du vil kunne oprette din organisation, når du har registreret dig.",
-    "mailling": "Mailingliste",
-    "maillingHelper": "Ved at indsende denne formular accepterer jeg at blive tilføjet til mailinglisten {{campaign}}. Jeg kan til enhver tid afmelde mig igen.",
-    "organisation": {
-      "another": "Vælg en anden organisation",
-      "collectsEmail": "Har du ikke et nyhedsbrev og ønsker ikke at indsamle e-mailadresser? (Du kan selv skjule denne funktion på din hjemmeside) Sæt kryds i dette felt:",
-      "collectsEmailHelper": "Jeg har ikke noget nyhedsbrev. Jeg er sikker på, at jeg ikke vil have en afkrydsningsboks til nyhedsbrevet, som indsamler e-mailadresser, som vi kan bruge bagefter.",
-      "crm": "Hvilken CRM-software bruger du?",
-      "doubleOptIn": "Mine tilhængere skal tilmelde sig dobbelt for at modtage nyhedsbrev",
-      "logged_in": "Du er logget ind under <b>{{orgName}}</b> organisationskonto",
-      "network": "Min organisation er en del af en paraplyorganisation...",
-      "networkHelper": "Vi byder alle organisationer velkommen!",
-      "organisationHelper": "Hvilken del af familien kommer du fra? Vi byder alle organisationer velkommen!",
-      "remarks": "Har du nogen kommentarer til værktøjet, som du vil fortælle os?",
-      "sectionTitle": "Organisation"
+    "csv": "CSV",
+    "delete": "Sletning",
+    "description": "Beskrivelse på én linje",
+    "downloadCSV": "Download CSV",
+    "downloadCSWHelp": "Download partnerdata som CSV. Kontaktoplysninger er kun tilgængelige for partnere, der har tilmeldt sig via URL.",
+    "edit": "Rediger",
+    "enterOrgUrl": "Indtast din organisations URL",
+    "export": {
+        "campaignDefault": "Alle kampagner",
+        "campaignLabel": "Kampagne for at eksportere",
+        "csv_help": "CSV er standardformatet. Brug det, medmindre du specifikt har brug for JSON.",
+        "errorIncomplete": "Der opstod en fejl, CSV-data var ufuldstændige.",
+        "errorPermission": "Du har ikke tilladelse til at eksportere data for denne organisation.",
+        "exportLabel": "Eksport",
+        "exportType": {
+            "activities": "Aktiviteter",
+            "activities_help": "Eksporterer handlinger foretaget af brugere, f.eks. underskrift, deling osv.",
+            "contacts": "Kontaktpersoner",
+            "contacts_help": "Eksporterer kun kontaktoplysninger."
+        },
+        "exporting": "Eksport",
+        "exportingWithCount": "Eksport af {{count}}...",
+        "exportingWithErrors": "(ingen nøgle til {{count}} handlinger)",
+        "gdpr": {
+            "double_opt_in": "Dobbelt opt-in",
+            "double_opt_in_help": "Supportere, der bekræftede deres deltagelse via e-mail-bekræftelses-URL",
+            "opt_in": "Vælg ind",
+            "opt_in_help": "Tilhængere, der valgte opt-on på en widget (\"Ja, jeg vil gerne modtage e-mails\"-radioknappen)",
+            "opt_out": "Meld dig ud",
+            "opt_out_help": "Supportere, der ikke ønsker at modtage nyhedsbreve (\"Nej, jeg ønsker ikke at modtage e-mails\"-radioknappen i widgeten eller opt-out-URL'en i e-mailen.",
+            "opt_out_required": "*Angiv venligst, at du er klar over konsekvenserne",
+            "opt_out_warning": "Jeg er klar over, at det er ulovligt at kontakte brugere, der ikke udtrykkeligt har givet samtykke, medmindre der er tale om meget begrænsede undtagelser."
+        },
+        "gdprLabel": "GDPR",
+        "json_help": "JSON-format til avancerede integrationer.",
+        "keyLabel": "Indlæs dekrypteringsnøgler",
+        "key_help": "Hvis dine data er krypterede, skal du indlæse krypteringsnøglen før eksport.",
+        "title": "Eksporter medlemsdata"
     },
-    "thanks": "Tak, fordi du deltager i denne kampagne",
-    "title": "Er du en organisation eller en social bevægelse, der ønsker at tilføje denne kampagne på din hjemmeside?",
-    "user": {
-      "country": "Dit land",
-      "emailAddress": "Din e-mailadresse",
-      "jobTitle": "Jobtitel",
-      "name": "Dit navn",
-      "phoneNumber": "Dit telefonnummer",
-      "phoneNumberHelper": "Inklusive landekode",
-      "sectionTitle": "Dine kontaktoplysninger",
-      "socialAccount": "Dine sociale medier",
-      "socialAccountHelper": "På Twitter/Instagram/Linkedin"
+    "extend": "Anmodning om forlængelse",
+    "extensionHint": "Hvis du klikker på REQUEST EXTENSION, åbnes din e-mailklient med en forudfyldt besked. Du er velkommen til at tilføje en kontekst, men husk kampagnens navn og den ønskede dato, så vi kan behandle din anmodning.",
+    "externalPartner": "kun eksterne partnere",
+    "extraSupporters": "Ekstra støtter",
+    "format": "Format",
+    "hasSupporters": "Har tilhængere",
+    "invalidUrl": "Indtast venligst en gyldig URL",
+    "invite": {
+        "another": "Inviter et andet teammedlem",
+        "copied": "Kopieret!",
+        "copy": "Kopier invitationens URL",
+        "default": "Du er inviteret til at tilmelde dig {{org}} -kontoen på Fix the Status Quo-dashboardet.\n\nDenne invitation er gyldig i de næste 24 timer. Accepter den venligst så hurtigt som muligt.\n\nVi er glade for at have dig med om bord!",
+        "emailHelper": "Vi sender en invitationsmail med et link, så du kan tilmelde dig med det samme.",
+        "messageLabel": "Personlig besked til den inviterede",
+        "required": "E-mail-adresse er påkrævet",
+        "roleLabel": "Vælg godkendelsesniveau",
+        "roles": {
+            "campaigner": {
+                "description": "Kan se og administrere handlinger, supportere og kampagnedata. Kan ikke ændre organisationsindstillinger eller eksportere data.",
+                "label": "Kampagnemager"
+            },
+            "coordinator": {
+                "description": "Kan se supporterdata, men kan ikke oprette kampagner eller administrere indstillinger eller eksportere data.",
+                "label": "Koordinator"
+            },
+            "owner": {
+                "description": "Fuld administrativ adgang. Kan administrere alt, inklusive indstillinger, kampagner, eksport og kryptering.",
+                "label": "Ejer"
+            },
+            "translator": {
+                "description": "Rediger kampagnetekst",
+                "label": "Oversætter"
+            }
+        },
+        "sent": "Invitation sendt til {{email}}",
+        "sentInstructions": "Du kan også dele nedenstående link direkte:",
+        "subject": "Invitation til at deltage i {{org}} på Fix the Status Quo-dashboardet",
+        "title": "Inviter til at deltage {{org}}",
+        "tooltip": "Bemærk: Kun 'ejer' vil kunne eksportere supporterdata.",
+        "translator": "Hej,\n\nVi kontakter dig for at invitere dig til at samarbejde om at oversætte og finpudse et kampagnebrev til dit land. Din forståelse af den lokale politiske kontekst vil være værdifuld - ikke kun i oversættelsen, men også for at sikre, at budskabet vækker genklang hos støtterne.\n\nBrevet er struktureret i flere sektioner, hver med flere varianter. Støtterne vil modtage tilfældigt sammensatte versioner for at maksimere engagementet og undgå at blive afvist af modtagerne.\n\nSå snart du har accepteret invitationen, vil du kunne få adgang til brevet [her]({{location}}). **Glem ikke at gemme, når du har foretaget dine ændringer!**\n\nNår dine bidrag er færdige, bedes du give os og koordinatoren besked, så vi kan implementere opdateringerne.\n\nVi sætter pris på din tid og ekspertise - dette er en fælles indsats for at styrke kampagnens gennemslagskraft.\n\n**For en sikkerheds skyld udløber dit link til invitationen om 24 timer.",
+        "translatorTitle": "Invitation til at deltage i {{org}} som oversætter"
     },
-    "verify": "Din e-mail er endnu ikke bekræftet. Tjek venligst din e-mail og klik på bekræftelseslinket for at fortsætte.",
-    "welcome": "Velkommen til partnerområdet for denne kampagne, der koordineres af {{coordinator}}"
-  },
-  "save": "Gemme",
-  "send": "Send",
-  "step": {
-    "create_org": "Opret din organisation",
-    "done": "Tag din widget",
-    "join_campaign": "Deltag i kampagnen",
-    "login": "Din konto",
-    "verify": "Bekræft din e-mail"
-  },
-  "supporters": "Tilhængere",
-  "widget": {
-    "edit_icon": "Indstillinger for {{id}}",
-    "lang": "Widgets sprog",
-    "stats_icon": "Statistik for {{id}}"
-  }
+    "join": {
+        "goal": "Hvor mange mennesker forventer du vil handle via din hjemmeside?",
+        "goalHelper": "Dette gæt vil kun blive set af koordinatoren ... og vi ved, at det er svært at estimere",
+        "request": "Planlægger du en dedikeret mailing til dine støtter? Planlægger du også aktiviteter på de sociale medier, herunder betalt annoncering?",
+        "requestHelper": "for at hjælpe os med at planlægge denne kampagne"
+    },
+    "joinedAt": "Siden",
+    "json": "JSON",
+    "languages": "Sprog",
+    "mainLanguage": "Hovedsprog",
+    "mainLanguageHelper": "Du vil kunne vælge forskellige sprog til dine widgets",
+    "mineOnly": "kun fra min organisation",
+    "month": "Måned",
+    "mttEnds": "MTT slutter ved: {{date}}",
+    "newEnd": "Ny slutdato",
+    "noPartnersMatch": "Ingen partnere matcher de valgte filtre.",
+    "onboarding": {
+        "done": "Du vil modtage en bekræftelse via e-mail. Du kan allerede indlejre en testversion af <1>widgeten på din hjemmeside</1>.",
+        "embargo": "Embargo",
+        "embargoHelper": "Jeg anerkender, at kampagnematerialet er under streng embargo indtil videre. Jeg accepterer IKKE at DELE disse materialer med nogen uden for min organisation.",
+        "intro": "For at øge vores gennemslagskraft har vi brug for en bred koalition, og vi har forsøgt at gøre det så enkelt som muligt for dig at være med.",
+        "login": "Registrer dig som bruger, eller log ind med dine oplysninger fra sociale medier eller din e-mail. Det er din personlige konto, og du vil kunne oprette din organisation, når du har registreret dig.",
+        "mailling": "Mailingliste",
+        "maillingHelper": "Ved at indsende denne formular accepterer jeg at blive tilføjet til mailinglisten {{campaign}}. Jeg kan til enhver tid afmelde mig igen.",
+        "organisation": {
+            "another": "Vælg en anden organisation",
+            "collectsEmail": "Har du ikke et nyhedsbrev og ønsker ikke at indsamle e-mailadresser? (Du kan selv skjule denne funktion på din hjemmeside) Sæt kryds i dette felt:",
+            "collectsEmailHelper": "Jeg har ikke noget nyhedsbrev. Jeg er sikker på, at jeg ikke vil have en afkrydsningsboks til nyhedsbrevet, som indsamler e-mailadresser, som vi kan bruge bagefter.",
+            "crm": "Hvilken CRM-software bruger du?",
+            "doubleOptIn": "Mine tilhængere skal tilmelde sig dobbelt for at modtage nyhedsbrev",
+            "logged_in": "Du er logget ind under <b>{{orgName}}</b> organisationskonto",
+            "network": "Min organisation er en del af en paraplyorganisation...",
+            "networkHelper": "Vi byder alle organisationer velkommen!",
+            "organisationHelper": "Hvilken del af familien kommer du fra? Vi byder alle organisationer velkommen!",
+            "remarks": "Har du nogen kommentarer til værktøjet, som du vil fortælle os?",
+            "sectionTitle": "Organisation"
+        },
+        "thanks": "Tak, fordi du deltager i denne kampagne",
+        "title": "Er du en organisation eller en social bevægelse, der ønsker at tilføje denne kampagne på din hjemmeside?",
+        "user": {
+            "country": "Dit land",
+            "emailAddress": "Din e-mailadresse",
+            "jobTitle": "Jobtitel",
+            "name": "Dit navn",
+            "phoneNumber": "Dit telefonnummer",
+            "phoneNumberHelper": "Inklusive landekode",
+            "sectionTitle": "Dine kontaktoplysninger",
+            "socialAccount": "Dine sociale medier",
+            "socialAccountHelper": "På Twitter/Instagram/Linkedin"
+        },
+        "verify": "Din e-mail er endnu ikke bekræftet. Tjek venligst din e-mail og klik på bekræftelseslinket for at fortsætte.",
+        "warning": {
+            "is_coordinator": "Du kan ikke deltage i en kampagne under **{{org}}**'s konto, det er koordinatoren for **{{campaign}}**.",
+            "is_member": "Du er medlem af organisationen **{{org}}**, som kører denne kampagne!"
+        },
+        "welcome": "Velkommen til partnerområdet for denne kampagne, der koordineres af {{coordinator}}"
+    },
+    "orgDuplicateError": "Din organisation bruger allerede Proca til en anden kampagne. Hvis du kender det teammedlem, der har lavet den, kan du bede vedkommende om at invitere dig.",
+    "orgName": "Navn på din organisation",
+    "organisation": "Organisation",
+    "other": "Andet",
+    "partnerJoinLink": "Link til partnere, der vil deltage i kampagnen",
+    "partners": "partnere",
+    "recentActions": "Handlinger i den forgangne uge",
+    "refreshMetadata": "Opdater din organisations oplysninger",
+    "requestExtension": "Anmodning om forlængelse af MTT for {{campaignName}}",
+    "save": "Gemme",
+    "send": "Send",
+    "startCampaign": "Start din kampagne",
+    "startFromTemplate": "Start din kampagne fra en skabelon",
+    "step": {
+        "configure_org": "Din organisation",
+        "create_org": "Opret din organisation",
+        "done": "Tag din widget",
+        "join_campaign": "Deltag i kampagnen",
+        "login": "Din konto",
+        "org_error": "Fejl",
+        "verify": "Bekræft din e-mail"
+    },
+    "supporters": "Tilhængere",
+    "supporters.tooltip": "Samlet antal deduplikerede handlinger",
+    "supportersHelp": "Antal unikke, deduplikerede tilhængere",
+    "topCampaignsTitle": "Mest aktive kampagner",
+    "total": "I alt",
+    "unusedOnly": "kun ubrugte widgets",
+    "website": "Hjemmeside",
+    "websiteHelper": "Indtast din organisations hjemmeside for at komme i gang",
+    "week": "Uge",
+    "widget": {
+        "edit_icon": "Indstillinger for {{id}}",
+        "lang": "Widgets sprog",
+        "shareable": "Delbart link",
+        "stats_icon": "Statistik for {{id}}",
+        "test": "Widget er i testtilstand"
+    }
 }

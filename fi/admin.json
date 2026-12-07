@@ -1,140 +1,223 @@
 {
-  "action": {
-    "mail2target": "Posti kohteeseen",
-    "register": "Rekisteröi",
-    "share": "Jaa sosiaalisessa mediassa"
-  },
-  "cancel": "Peruuta",
-  "close": "Sulje",
-  "createOrg": {
-    "intro": "Nopein tapa on aloittaa organisaatiosi Twitter-tilistä (jos sinulla on useita, valitse yksi).",
-    "manual": "Siirry täyttämään tiedot manuaalisesti",
-    "noTwitter": "Organisaationi ei ole Twitterissä"
-  },
-  "csv": "CSV",
-  "delete": "Poista",
-  "edit": "Muokkaa",
-  "export": {
-    "campaignLabel": "Vientikampanja",
-    "csv_help": "CSV on vakiomuoto. Käytä tätä, ellet tarvitse erityisesti JSON-muotoa.",
-    "errorIncomplete": "Tapahtui virhe, CSV-tiedot ovat epätäydellisiä.",
-    "errorPermission": "Sinulla ei ole lupaa viedä tämän organisaation tietoja.",
-    "exportLabel": "Vie",
-    "exportType": {
-      "activities": "Toiminta",
-      "activities_help": "Vie käyttäjien tekemät toimet, kuten allekirjoittaminen, jakaminen jne.",
-      "contacts": "Yhteystiedot",
-      "contacts_help": "Vie vain yhteystiedot."
+    "Customise": "Mukauta",
+    "Fields": "Kentät",
+    "Required": "Vaadittu",
+    "Show": "Näytä",
+    "Stats": "Tilastot",
+    "Switch to fill the details manually": "Siirry täyttämään tiedot manuaalisesti",
+    "Twitter Account": "Twitter-tili",
+    "Used to fill the details of your organisation": "Käytetään organisaationne tietojen täyttämiseen",
+    "Used to pre-fill name, description and logo of your organisation": "Käytetään organisaation nimen, kuvauksen ja logon esitäyttöön.",
+    "View your widget for {{org}}": "Näytä vimpaimesi {{org}}:lle",
+    "You can register an new organisation to join the coalition": "Voit rekisteröidä uuden organisaation liittyäkseen liittouman jäseneksi",
+    "You can update your organisation's details": "Voit päivittää organisaatiosi tiedot",
+    "action": {
+        "donate": "Lahjoita",
+        "email": "Sähköposti",
+        "mail2target": "Posti kohteeseen",
+        "petition": "Vetoomus",
+        "pledge": "Lupaus",
+        "register": "Rekisteröi",
+        "share": "Jaa sosiaalisessa mediassa",
+        "signature": "Allekirjoitus",
+        "twitter_click": "Tweet kohteeseen"
     },
-    "exporting": "Vienti",
-    "exportingWithCount": "Vienti {{count}}...",
-    "exportingWithErrors": "(ei näppäintä {{count}} toimintoja varten)",
-    "gdpr": {
-      "double_opt_in": "Kaksinkertainen opt-in",
-      "double_opt_in_help": "Tukijat, jotka vahvistivat osallistumisensa sähköpostitse vahvistusosoitteella URL-osoite.",
-      "opt_in": "Opt in",
-      "opt_in_help": "Kannattajat, jotka valitsivat opt-on-valinnan widgetissä (\"Kyllä, haluan vastaanottaa sähköposteja\" -valintaruutu).",
-      "opt_out": "Opt out",
-      "opt_out_help": "Tukijat, jotka eivät halua vastaanottaa uutiskirjeitä (\"Ei, en halua vastaanottaa sähköposteja\" -valintanappi widgetissä tai opt-out-osoite sähköpostissa."
-    },
-    "gdprLabel": "GDPR",
-    "json_help": "JSON-muodossa kehittyneitä integraatioita varten.",
-    "keyLabel": "Lataa salauksen purkuavaimet",
-    "key_help": "Jos tiedot on salattu, lataa salausavain ennen vientiä.",
-    "title": "Vie jäsentiedot"
-  },
-  "externalPartner": "vain ulkoiset kumppanit",
-  "format": "Muotoilu",
-  "invite": {
-    "another": "Kutsu toinen tiimin jäsen",
+    "actions": "Toimet",
+    "activePartners": "Aktiiviset kumppanit",
+    "activePartners.tooltip": "Kumppanuusorganisaatioiden lukumäärä, joilla on yli 20 tukijaa",
+    "addPetition": "Lisää vetoomus",
+    "all": "Kaikki",
+    "campaignFromTemplate": "Lisää kampanja mallista",
+    "campaignsPageTitle": "Kampanjat, joita hallinnoit tai joissa olet yhteistyökumppani",
+    "cancel": "Peruuta",
+    "close": "Sulje",
+    "contact": "Ota yhteyttä",
+    "contactSupport": "Ota yhteyttä tukeen",
     "copied": "Kopioitu!",
-    "copy": "Kopioi kutsun URL-osoite",
-    "default": "Sinua pyydetään liittymään {{org}} -tilille Fix the Status Quo -kojelaudalla.\n\nTämä kutsu on voimassa seuraavat 24 tuntia. Hyväksy se mahdollisimman pian.\n\nOlemme innoissamme saadessamme sinut mukaan!",
-    "emailHelper": "Lähetämme kutsusähköpostin, jossa on linkki liittymiseen heti.",
-    "messageLabel": "Henkilökohtainen viesti kutsutulle",
-    "required": "Sähköpostiosoite vaaditaan",
-    "roleLabel": "Valitse valtuutustaso",
-    "roles": {
-      "campaigner": {
-        "description": "Voi tarkastella ja hallita toimia, tukijoita ja kampanjatietoja. Ei voi muuttaa organisaation asetuksia tai viedä tietoja.",
-        "label": "Kampanjoija"
-      },
-      "coordinator": {
-        "description": "Voi tarkastella tukijatietoja, mutta ei voi luoda kampanjoita tai hallita asetuksia tai viedä tietoja.",
-        "label": "Koordinaattori"
-      },
-      "owner": {
-        "description": "Täysi hallinnollinen käyttöoikeus. Voit hallita kaikkea, myös asetuksia, kampanjoita, vientiä ja salausta.",
-        "label": "Omistaja"
-      },
-      "translator": {
-        "description": "Muokkaa kampanjatekstiä",
-        "label": "Kääntäjä"
-      }
+    "copy": "Kopioi leikepöydälle",
+    "country": "Maa",
+    "countryHelper": "Auttaa meitä kartoittamaan kannattajiemme levinneisyyttä",
+    "countryRequired": "Maa vaaditaan",
+    "create": "Luo",
+    "createOrg": {
+        "intro": "Nopein tapa on aloittaa organisaatiosi Twitter-tilistä (jos sinulla on useita, valitse yksi).",
+        "manual": "Siirry täyttämään tiedot manuaalisesti",
+        "noTwitter": "Organisaationi ei ole Twitterissä"
     },
-    "sent": "Kutsu lähetetään osoitteeseen {{email}}",
-    "sentInstructions": "Voit myös jakaa alla olevan linkin suoraan:",
-    "subject": "Kutsu liittyä {{org}} Fix the Status Quo -mittaristoon.",
-    "title": "Kutsu liittymään {{org}}",
-    "tooltip": "Huomautus: Vain \"omistaja\" voi viedä tukijatiedot.",
-    "translator": "Hei,\n\nHaluamme pyytää teitä tekemään yhteistyötä kampanjakirjeen kääntämiseksi ja hiomiseksi maassanne. Tietämyksesi paikallisesta poliittisesta tilanteesta olisi arvokasta - ei pelkästään käännöksessä, vaan myös sen varmistamisessa, että viesti saavuttaa tehokkaasti kannattajat.\n\nKirje on jäsennelty useisiin osiin, joista jokaisessa on useita muunnelmia. Kannattajat saavat satunnaisesti kootut versiot, jotta sitoutuminen olisi mahdollisimman suurta ja jotta vastaanottajat eivät jättäisi kirjettä pois.\n\nHeti kun olet hyväksynyt kutsun, pääset tutustumaan kirjeeseen [täällä]({{location}}). **Älkää unohtako tallentaa, kun olette tehneet muutokset!**\n\nKun panoksesi on valmis, ilmoita siitä meille ja koordinaattorille, jotta voimme ottaa päivitykset käyttöön.\n\nArvostamme aikaanne ja asiantuntemustanne - tämä on yhteinen ponnistus kampanjan vaikutuksen vahvistamiseksi.\n\n**Turvallisuuden vuoksi kutsulinkkisi vanhenee 24 tunnin kuluttua.**",
-    "translatorTitle": "Kutsu liittymään kääntäjäksi osoitteeseen {{org}}."
-  },
-  "join": {
-    "goal": "Kuinka monen ihmisen odotat ryhtyvän toimiin verkkosivustosi kautta?",
-    "goalHelper": "Tämän arvauksen näkee vain koordinaattori... ja tiedämme, että sitä on vaikea arvioida...",
-    "request": "Suunnitteletko tukijoillesi suunnattua postitusta? Suunnitteletteko myös sosiaalisen median toimintaa, mukaan lukien maksettu mainonta?",
-    "requestHelper": "auttamaan meitä tämän kampanjan suunnittelussa"
-  },
-  "json": "JSON",
-  "onboarding": {
-    "done": "Saat vahvistusviestin sähköpostitse. Voit jo upottaa testiversion <1>vimpaimesta verkkosivustollesi</1>",
-    "intro": "Vaikuttavuuden lisäämiseksi tarvitsemme laajan koalition, ja yritimme tehdä siitä mahdollisimman yksinkertaisen, jotta voit liittyä siihen.",
-    "login": "Rekisteröidy käyttäjäksi tai kirjaudu sisään sosiaalisen median tunnuksillasi tai sähköpostiosoitteellasi. Se on henkilökohtainen tilisi, voit perustaa organisaatiosi rekisteröinnin jälkeen.",
-    "mailling": "Postituslista",
-    "maillingHelper": "Lähettämällä tämän lomakkeen suostun siihen, että minut lisätään {{campaign}} -postituslistalle. Voin peruuttaa tilaukseni milloin tahansa.",
-    "organisation": {
-      "another": "Valitse toinen organisaatio",
-      "collectsEmail": "Sinulla ei ole uutiskirjettä etkä halua kerätä sähköpostiosoitteita? (Voit itse piilottaa tämän ominaisuuden verkkosivustollasi) Rastita tämä ruutu:",
-      "collectsEmailHelper": "Minulla ei ole uutiskirjettä. Olen varma, etten halua uutiskirjeeseen rasti ruutuun, joka kerää sähköpostiosoitteita, joita voimme käyttää jälkikäteen.",
-      "crm": "Mitä CRM-ohjelmistoa käytät?",
-      "doubleOptIn": "Kannattajieni on tehtävä kaksinkertainen opt in saadakseen uutiskirjeen.",
-      "logged_in": "Olet kirjautunut sisään osoitteessa <b>{{orgName}}</b> organisaatiotilillä.",
-      "network": "Organisaationi on osa kattojärjestöä...",
-      "networkHelper": "Kaikki organisaatiot ovat tervetulleita!",
-      "organisationHelper": "Mistä suvun osasta olet kotoisin? Kaikki organisaatiot ovat tervetulleita!",
-      "remarks": "Onko sinulla kommentteja työkalusta, jotka haluat kertoa meille?",
-      "sectionTitle": "Organisaatio"
+    "csv": "CSV",
+    "delete": "Poista",
+    "description": "Yhden rivin kuvaus",
+    "downloadCSV": "Lataa CSV",
+    "downloadCSWHelp": "Lataa kumppaneiden tiedot CSV-muodossa. Yhteystiedot ovat saatavilla vain niiden kumppaneiden osalta, jotka ovat liittyneet URL-osoitteen kautta.",
+    "edit": "Muokkaa",
+    "enterOrgUrl": "Kirjoita organisaatiosi URL-osoite",
+    "export": {
+        "campaignDefault": "Kaikki kampanjat",
+        "campaignLabel": "Vientikampanja",
+        "csv_help": "CSV on vakiomuoto. Käytä tätä, ellet tarvitse erityisesti JSON-muotoa.",
+        "errorIncomplete": "Tapahtui virhe, CSV-tiedot ovat epätäydellisiä.",
+        "errorPermission": "Sinulla ei ole lupaa viedä tämän organisaation tietoja.",
+        "exportLabel": "Vie",
+        "exportType": {
+            "activities": "Toiminta",
+            "activities_help": "Vie käyttäjien tekemät toimet, kuten allekirjoittaminen, jakaminen jne.",
+            "contacts": "Yhteystiedot",
+            "contacts_help": "Vie vain yhteystiedot."
+        },
+        "exporting": "Vienti",
+        "exportingWithCount": "Vienti {{count}}...",
+        "exportingWithErrors": "(ei näppäintä {{count}} toimintoja varten)",
+        "gdpr": {
+            "double_opt_in": "Kaksinkertainen opt-in",
+            "double_opt_in_help": "Tukijat, jotka vahvistivat osallistumisensa sähköpostitse vahvistusosoitteella URL-osoite.",
+            "opt_in": "Opt in",
+            "opt_in_help": "Kannattajat, jotka valitsivat opt-on-valinnan widgetissä (\"Kyllä, haluan vastaanottaa sähköposteja\" -valintaruutu).",
+            "opt_out": "Opt out",
+            "opt_out_help": "Tukijat, jotka eivät halua vastaanottaa uutiskirjeitä (\"Ei, en halua vastaanottaa sähköposteja\" -valintanappi widgetissä tai opt-out-osoite sähköpostissa.",
+            "opt_out_required": "*Kirjoita, että olet tietoinen seurauksista.",
+            "opt_out_warning": "Olen tietoinen siitä, että on laitonta ottaa yhteyttä käyttäjiin, jotka eivät ole nimenomaisesti antaneet suostumustaan, paitsi hyvin rajoitetuissa poikkeustapauksissa."
+        },
+        "gdprLabel": "GDPR",
+        "json_help": "JSON-muodossa kehittyneitä integraatioita varten.",
+        "keyLabel": "Lataa salauksen purkuavaimet",
+        "key_help": "Jos tiedot on salattu, lataa salausavain ennen vientiä.",
+        "title": "Vie jäsentiedot"
     },
-    "thanks": "Kiitos, että liityt tähän kampanjaan",
-    "title": "Oletko järjestö tai yhteiskunnallinen liike, joka haluaa lisätä tämän kampanjan sivustollesi?",
-    "user": {
-      "country": "Maasi",
-      "emailAddress": "Sähköpostiosoitteesi",
-      "jobTitle": "Työn nimi",
-      "name": "Nimesi",
-      "phoneNumber": "Puhelinnumerosi",
-      "phoneNumberHelper": "Mukaan lukien maakoodi",
-      "sectionTitle": "Yhteystietosi",
-      "socialAccount": "Sosiaalinen media",
-      "socialAccountHelper": "Twitterissä/Instagramissa/Linkedinissä"
+    "extend": "Laajentamispyyntö",
+    "extensionHint": "Napsauttamalla REQUEST EXTENSION avautuu sähköpostiohjelmasi ja esitäytetty viesti. Voit vapaasti lisätä mitä tahansa asiayhteyttä, mutta säilytä kampanjan nimi ja pyydetty päivämäärä, jotta voimme käsitellä pyyntöäsi.",
+    "externalPartner": "vain ulkoiset kumppanit",
+    "extraSupporters": "Ylimääräiset kannattajat",
+    "format": "Muotoilu",
+    "hasSupporters": "On kannattajia",
+    "invalidUrl": "Kirjoita kelvollinen URL-osoite",
+    "invite": {
+        "another": "Kutsu toinen tiimin jäsen",
+        "copied": "Kopioitu!",
+        "copy": "Kopioi kutsun URL-osoite",
+        "default": "Sinua pyydetään liittymään {{org}} -tilille Fix the Status Quo -kojelaudalla.\n\nTämä kutsu on voimassa seuraavat 24 tuntia. Hyväksy se mahdollisimman pian.\n\nOlemme innoissamme saadessamme sinut mukaan!",
+        "emailHelper": "Lähetämme kutsusähköpostin, jossa on linkki liittymiseen heti.",
+        "messageLabel": "Henkilökohtainen viesti kutsutulle",
+        "required": "Sähköpostiosoite vaaditaan",
+        "roleLabel": "Valitse valtuutustaso",
+        "roles": {
+            "campaigner": {
+                "description": "Voi tarkastella ja hallita toimia, tukijoita ja kampanjatietoja. Ei voi muuttaa organisaation asetuksia tai viedä tietoja.",
+                "label": "Kampanjoija"
+            },
+            "coordinator": {
+                "description": "Voi tarkastella tukijatietoja, mutta ei voi luoda kampanjoita tai hallita asetuksia tai viedä tietoja.",
+                "label": "Koordinaattori"
+            },
+            "owner": {
+                "description": "Täysi hallinnollinen käyttöoikeus. Voit hallita kaikkea, myös asetuksia, kampanjoita, vientiä ja salausta.",
+                "label": "Omistaja"
+            },
+            "translator": {
+                "description": "Muokkaa kampanjatekstiä",
+                "label": "Kääntäjä"
+            }
+        },
+        "sent": "Kutsu lähetetään osoitteeseen {{email}}",
+        "sentInstructions": "Voit myös jakaa alla olevan linkin suoraan:",
+        "subject": "Kutsu liittyä {{org}} Fix the Status Quo -mittaristoon.",
+        "title": "Kutsu liittymään {{org}}",
+        "tooltip": "Huomautus: Vain \"omistaja\" voi viedä tukijatiedot.",
+        "translator": "Hei,\n\nHaluamme pyytää teitä tekemään yhteistyötä kampanjakirjeen kääntämiseksi ja hiomiseksi maassanne. Tietämyksesi paikallisesta poliittisesta tilanteesta olisi arvokasta - ei pelkästään käännöksessä, vaan myös sen varmistamisessa, että viesti saavuttaa tehokkaasti kannattajat.\n\nKirje on jäsennelty useisiin osiin, joista jokaisessa on useita muunnelmia. Kannattajat saavat satunnaisesti kootut versiot, jotta sitoutuminen olisi mahdollisimman suurta ja jotta vastaanottajat eivät jättäisi kirjettä pois.\n\nHeti kun olet hyväksynyt kutsun, pääset tutustumaan kirjeeseen [täällä]({{location}}). **Älkää unohtako tallentaa, kun olette tehneet muutokset!**\n\nKun panoksesi on valmis, ilmoita siitä meille ja koordinaattorille, jotta voimme ottaa päivitykset käyttöön.\n\nArvostamme aikaanne ja asiantuntemustanne - tämä on yhteinen ponnistus kampanjan vaikutuksen vahvistamiseksi.\n\n**Turvallisuuden vuoksi kutsulinkkisi vanhenee 24 tunnin kuluttua.**",
+        "translatorTitle": "Kutsu liittymään kääntäjäksi osoitteeseen {{org}}."
     },
-    "verify": "Sähköpostiasi ei ole vielä vahvistettu. Tarkista sähköpostiosoitteesi ja klikkaa vahvistuslinkkiä jatkaaksesi.",
-    "welcome": "Tervetuloa tämän kampanjan yhteistyökumppaneiden alueelle, jota koordinoi seuraavat tahot {{coordinator}}"
-  },
-  "save": "Tallenna",
-  "send": "Lähetä",
-  "step": {
-    "create_org": "Luo organisaatiosi",
-    "done": "Ota vimpaimesi",
-    "join_campaign": "Liity kampanjaan",
-    "login": "Tilisi",
-    "verify": "Vahvista sähköpostiosoitteesi"
-  },
-  "supporters": "Kannattajat",
-  "widget": {
-    "edit_icon": "Asetukset {{id}}",
-    "lang": "Widgetin kieli",
-    "stats_icon": "Tilastot {{id}}"
-  }
+    "join": {
+        "goal": "Kuinka monen ihmisen odotat ryhtyvän toimiin verkkosivustosi kautta?",
+        "goalHelper": "Tämän arvauksen näkee vain koordinaattori... ja tiedämme, että sitä on vaikea arvioida...",
+        "request": "Suunnitteletko tukijoillesi suunnattua postitusta? Suunnitteletteko myös sosiaalisen median toimintaa, mukaan lukien maksettu mainonta?",
+        "requestHelper": "auttamaan meitä tämän kampanjan suunnittelussa"
+    },
+    "joinedAt": "Koska",
+    "json": "JSON",
+    "languages": "Kielet",
+    "mainLanguage": "Tärkein kieli",
+    "mainLanguageHelper": "Voit valita eri kieliä widgeteillesi.",
+    "mineOnly": "vain minun organisaatiostani",
+    "month": "Kuukausi",
+    "mttEnds": "MTT päättyy klo: {{date}}",
+    "newEnd": "Uusi päättymispäivä",
+    "noPartnersMatch": "Yksikään kumppani ei vastaa valittuja suodattimia.",
+    "onboarding": {
+        "done": "Saat vahvistusviestin sähköpostitse. Voit jo upottaa testiversion <1>vimpaimesta verkkosivustollesi</1>",
+        "embargo": "Embargo",
+        "embargoHelper": "Hyväksyn, että kampanjamateriaali on ehdottomasti kielletty toistaiseksi. Suostun siihen, etten jaa näitä materiaaleja kenellekään organisaationi ulkopuoliselle.",
+        "intro": "Vaikuttavuuden lisäämiseksi tarvitsemme laajan koalition, ja yritimme tehdä siitä mahdollisimman yksinkertaisen, jotta voit liittyä siihen.",
+        "login": "Rekisteröidy käyttäjäksi tai kirjaudu sisään sosiaalisen median tunnuksillasi tai sähköpostiosoitteellasi. Se on henkilökohtainen tilisi, voit perustaa organisaatiosi rekisteröinnin jälkeen.",
+        "mailling": "Postituslista",
+        "maillingHelper": "Lähettämällä tämän lomakkeen suostun siihen, että minut lisätään {{campaign}} -postituslistalle. Voin peruuttaa tilaukseni milloin tahansa.",
+        "organisation": {
+            "another": "Valitse toinen organisaatio",
+            "collectsEmail": "Sinulla ei ole uutiskirjettä etkä halua kerätä sähköpostiosoitteita? (Voit itse piilottaa tämän ominaisuuden verkkosivustollasi) Rastita tämä ruutu:",
+            "collectsEmailHelper": "Minulla ei ole uutiskirjettä. Olen varma, etten halua uutiskirjeeseen rasti ruutuun, joka kerää sähköpostiosoitteita, joita voimme käyttää jälkikäteen.",
+            "crm": "Mitä CRM-ohjelmistoa käytät?",
+            "doubleOptIn": "Kannattajieni on tehtävä kaksinkertainen opt in saadakseen uutiskirjeen.",
+            "logged_in": "Olet kirjautunut sisään osoitteessa <b>{{orgName}}</b> organisaatiotilillä.",
+            "network": "Organisaationi on osa kattojärjestöä...",
+            "networkHelper": "Kaikki organisaatiot ovat tervetulleita!",
+            "organisationHelper": "Mistä suvun osasta olet kotoisin? Kaikki organisaatiot ovat tervetulleita!",
+            "remarks": "Onko sinulla kommentteja työkalusta, jotka haluat kertoa meille?",
+            "sectionTitle": "Organisaatio"
+        },
+        "thanks": "Kiitos, että liityt tähän kampanjaan",
+        "title": "Oletko järjestö tai yhteiskunnallinen liike, joka haluaa lisätä tämän kampanjan sivustollesi?",
+        "user": {
+            "country": "Maasi",
+            "emailAddress": "Sähköpostiosoitteesi",
+            "jobTitle": "Työn nimi",
+            "name": "Nimesi",
+            "phoneNumber": "Puhelinnumerosi",
+            "phoneNumberHelper": "Mukaan lukien maakoodi",
+            "sectionTitle": "Yhteystietosi",
+            "socialAccount": "Sosiaalinen media",
+            "socialAccountHelper": "Twitterissä/Instagramissa/Linkedinissä"
+        },
+        "verify": "Sähköpostiasi ei ole vielä vahvistettu. Tarkista sähköpostiosoitteesi ja klikkaa vahvistuslinkkiä jatkaaksesi.",
+        "warning": {
+            "is_coordinator": "Et voi liittyä kampanjaan **{{org}}**:n tilillä, sillä se on **{{campaign}}**:n koordinaattori.",
+            "is_member": "Olet tämän kampanjan järjestön **{{org}}** jäsen!"
+        },
+        "welcome": "Tervetuloa tämän kampanjan yhteistyökumppaneiden alueelle, jota koordinoi seuraavat tahot {{coordinator}}"
+    },
+    "orgDuplicateError": "Organisaatiosi käyttää Procaa jo johonkin toiseen kampanjaan. Jos tunnet tiimin jäsenen, joka on luonut sen, pyydä häntä kutsumaan sinut mukaan, muutoin",
+    "orgName": "Organisaationne nimi",
+    "organisation": "Organisaatio",
+    "other": "Muut",
+    "partnerJoinLink": "Linkki yhteistyökumppaneille kampanjaan liittymistä varten",
+    "partners": "yhteistyökumppanit",
+    "recentActions": "Kuluneen viikon aikana toteutetut toimet",
+    "refreshMetadata": "Päivitä organisaatiosi tiedot",
+    "requestExtension": "MTT:n pidennyspyyntö {{campaignName}}",
+    "save": "Tallenna",
+    "send": "Lähetä",
+    "startCampaign": "Aloita kampanja",
+    "startFromTemplate": "Aloita kampanja mallin pohjalta",
+    "step": {
+        "configure_org": "Organisaatiosi",
+        "create_org": "Luo organisaatiosi",
+        "done": "Ota vimpaimesi",
+        "join_campaign": "Liity kampanjaan",
+        "login": "Tilisi",
+        "org_error": "Virhe",
+        "verify": "Vahvista sähköpostiosoitteesi"
+    },
+    "supporters": "Kannattajat",
+    "supporters.tooltip": "Deduplikoitujen toimien kokonaismäärä",
+    "supportersHelp": "Ainutkertaisten, deduplikoitujen kannattajien lukumäärä",
+    "topCampaignsTitle": "Aktiivisimmat kampanjat",
+    "total": "Yhteensä",
+    "unusedOnly": "vain käyttämättömät vimpaimet",
+    "website": "Verkkosivusto",
+    "websiteHelper": "Kirjoita organisaatiosi verkkosivusto päästäksesi alkuun",
+    "week": "Viikko",
+    "widget": {
+        "edit_icon": "Asetukset {{id}}",
+        "lang": "Widgetin kieli",
+        "shareable": "Jaettava linkki",
+        "stats_icon": "Tilastot {{id}}",
+        "test": "Widget on testitilassa"
+    }
 }

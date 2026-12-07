@@ -1,141 +1,230 @@
 {
-  "action": {
-    "mail2target": "Courrier au destinataire",
-    "register": "Registre",
-    "share": "Partager sur les médias sociaux"
-  },
-  "cancel": "Annuler",
-  "close": "Fermer",
-  "createOrg": {
-    "intro": "Le plus rapide est de commencer par le compte Twitter de votre organisation (si vous en avez plusieurs, choisissez-en un).",
-    "manual": "Commencez à remplir les détails manuellement",
-    "noTwitter": "Mon organisation n'est pas sur Twitter"
-  },
-  "csv": "CSV",
-  "delete": "Supprimer",
-  "edit": "Editer",
-  "export": {
-    "campaignLabel": "Campagne d'exportation",
-    "csv_help": "CSV est le format standard. Utilisez-le à moins que vous n'ayez spécifiquement besoin de JSON.",
-    "errorIncomplete": "Il y a eu une erreur, les données CSV sont incomplètes.",
-    "errorPermission": "Vous n'avez pas l'autorisation d'exporter des données pour cette organisation.",
-    "exportLabel": "Exportation",
-    "exportType": {
-      "activities": "Activités",
-      "activities_help": "Exporte les actions effectuées par les utilisateurs, telles que la signature, le partage, etc.",
-      "contacts": "Contacts",
-      "contacts_help": "Exporte uniquement les informations de contact."
+    "Customise": "Personnaliser",
+    "Fields": "Champs",
+    "My organisation isn't on twitter": "Mon organisation n’est pas sur twitter",
+    "Required": "Exigée",
+    "Show": "Afficher",
+    "Stats": "Statistiques",
+    "Switch to fill the details manually": "Commencez à remplir les détails manuellement",
+    "Twitter Account": "Compte Twitter",
+    "Used to fill the details of your organisation": "Utilisé pour remplir les détails de votre organisation",
+    "Used to pre-fill name, description and logo of your organisation": "Utilisé pour pré-remplir le nom, la description et le logo de votre organisation.",
+    "View your widget for {{org}}": "Consultez votre widget pour {{org}}",
+    "You are also a member of {{org}}": "👋 Hey stop ! Vous êtes le collaborateur de {{org}}, qui mène cette campagne ! Vous ne pouvez pas la rejoindre en tant que partenaire !",
+    "You are one of the coordinators of that campaign": "Vous êtes l'un des coordinateurs de cette campagne.",
+    "You are registered for {{campaign}}": "Vous êtes inscrit à {{campaign}}.",
+    "You can register an new organisation to join the coalition": "Vous pouvez inscrire une nouvelle organisation pour qu'elle rejoigne la coalition",
+    "You can update your organisation's details": "Vous pouvez mettre à jour les coordonnées de votre organisation.",
+    "action": {
+        "donate": "Faire un don",
+        "email": "Courriel",
+        "mail2target": "Courrier au destinataire",
+        "petition": "Pétition",
+        "pledge": "Engagement",
+        "register": "Registre",
+        "share": "Partager sur les médias sociaux",
+        "signature": "Signature",
+        "twitter_click": "Tweet à cibler"
     },
-    "exporting": "Exportation",
-    "exportingWithCount": "Exportation {{count}}...",
-    "exportingWithErrors": "(pas de touche pour les actions {{count}} )",
-    "gdpr": {
-      "double_opt_in": "Double opt-in",
-      "double_opt_in_help": "Les supporters qui ont confirmé leur participation par l'intermédiaire de l'URL de confirmation du courrier électronique",
-      "opt_in": "Opt in",
-      "opt_in_help": "Les sympathisants qui ont choisi l'option \"opt-on\" sur un widget (bouton radio \"Oui, je veux recevoir des courriels\")",
-      "opt_out": "Refus de participer",
-      "opt_out_help": "Les supporters qui ne veulent pas recevoir de newsletter (bouton radio \"Non, je ne veux pas recevoir d'e-mails\" sur le widget ou URL d'exclusion dans l'e-mail)."
-    },
-    "gdprLabel": "GDPR",
-    "json_help": "Format JSON pour les intégrations avancées.",
-    "keyLabel": "Charger les clés de décryptage",
-    "key_help": "Si vos données sont cryptées, chargez la clé de cryptage avant l'exportation.",
-    "title": "Exporter les données des membres"
-  },
-  "externalPartner": "uniquement les partenaires externes",
-  "format": "Format",
-  "invite": {
-    "another": "Inviter un autre membre de l'équipe",
+    "actions": "Actions",
+    "activePartners": "Partenaires actifs",
+    "activePartners.tooltip": "Nombre d'organisations partenaires ayant plus de 20 sympathisants",
+    "addPetition": "Ajouter une pétition",
+    "all": "Tous",
+    "campaignFromTemplate": "Ajouter une campagne à partir d'un modèle",
+    "campaignsPageTitle": "Campagnes que vous gérez ou dont vous êtes partenaire",
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "contact": "Contact",
+    "contactSupport": "Contacter l'assistance",
     "copied": "Copié !",
-    "copy": "Copier l'URL de l'invitation",
-    "default": "Tu es invité.e à rejoindre le compte {{org}} sur le tableau de bord \"Fix the Status Quo\".\n\nCette invitation sera valable pendant les prochaines 24 heures. Merci de l'accepter dès que possible.\n\nNous sommes ravis de te compter parmi nous !",
-    "emailHelper": "Nous vous enverrons un courriel d'invitation avec un lien pour vous rejoindre immédiatement.",
-    "messageLabel": "Message personnel pour l'invité",
-    "required": "L'adresse électronique est requise",
-    "roleLabel": "Sélectionner le niveau d'authentification",
-    "roles": {
-      "campaigner": {
-        "description": "Peut visualiser et gérer les actions, les supporters et les données de la campagne. Il n'est pas possible de modifier les paramètres de l'organisation ou d'exporter des données.",
-        "label": "Responsable de campagne"
-      },
-      "coordinator": {
-        "description": "Peut consulter les données des supporters, mais ne peut pas créer de campagnes, gérer les paramètres ou exporter des données.",
-        "label": "Coordinateur"
-      },
-      "owner": {
-        "description": "Accès administratif complet. Peut tout gérer, y compris les paramètres, les campagnes, les exportations et le cryptage.",
-        "label": "Propriétaire"
-      },
-      "translator": {
-        "description": "Modifier le texte de la campagne",
-        "label": "Traducteur"
-      }
+    "copy": "Copier dans le presse-papiers",
+    "country": "Pays",
+    "countryHelper": "Nous aide à cartographier la répartition de nos sympathisants",
+    "countryRequired": "Le pays est requis",
+    "create": "Créer",
+    "createOrg": {
+        "intro": "Le plus rapide est de commencer par le compte Twitter de votre organisation (si vous en avez plusieurs, choisissez-en un).",
+        "manual": "Commencez à remplir les détails manuellement",
+        "noTwitter": "Mon organisation n'est pas sur Twitter"
     },
-    "sent": "Invitation envoyée à {{email}}",
-    "sentInstructions": "Vous pouvez également partager directement le lien ci-dessous :",
-    "subject": "Invitation à rejoindre {{org}} sur le tableau de bord \"Fix the Status Quo\".",
-    "title": "Inviter à Rejoindre {{org}}",
-    "tooltip": "Note : Seul le \"propriétaire\" pourra exporter les données des supporters.",
-    "translator": "Bonjour,\n\nNous vous invitons à collaborer à la traduction et à l'amélioration d'une lettre de campagne pour votre pays. Votre compréhension du contexte politique local serait précieuse, non seulement pour la traduction, mais aussi pour s'assurer que le message trouve un écho efficace auprès des sympathisants.\n\nLa lettre est structurée en plusieurs sections, chacune comportant plusieurs variantes. Les partisans recevront des versions assemblées de manière aléatoire afin de maximiser l'engagement et d'éviter que les destinataires ne les rejettent.\n\nDès que vous aurez accepté l'invitation, vous pourrez accéder à la lettre [ici]({{location}}). **N'oubliez pas de sauvegarder vos modifications !\n\nUne fois vos contributions terminées, veuillez nous en informer ainsi que le coordinateur afin que nous puissions déployer les mises à jour.\n\nNous apprécions votre temps et votre expertise - il s'agit d'un effort partagé pour renforcer l'impact de la campagne.\n\n**Pour des raisons de sécurité, votre lien d'accès à l'invitation expirera dans 24 heures.",
-    "translatorTitle": "Invitation à rejoindre {{org}} en tant que traducteur"
-  },
-  "join": {
-    "goal": "Combien de personnes pensez-vous que votre site Web va susciter des actions ?",
-    "goalHelper": "Cette estimation ne sera vue que par le coordinateur... et nous savons qu’elle est difficile à estimer.",
-    "request": "Prévoyez-vous un mailing dédié à vos supporters ? Prévoyez-vous également des activités dans les médias sociaux, y compris des publicités payantes ?",
-    "requestHelper": "pour nous aider aider à organiser cette campagne"
-  },
-  "json": "JSON",
-  "onboarding": {
-    "done": "Vous recevrez un message de confirmation par e-mail. Vous pouvez d'ores et déjà intégrer une version de test du <1>widget sur votre site web</1> ;",
-    "intro": "Pour accroître notre impact, nous avons besoin d'une large coalition et nous avons essayé de faire en sorte que vous puissiez la rejoindre le plus simplement possible.",
-    "login": "Pour commencer, vous devez vous inscrire ou vous connecter, si vous êtes déjà inscrit.",
-    "mailling": "Liste de diffusion",
-    "maillingHelper": "En soumettant ce formulaire, j'accepte d'être ajouté à la liste de diffusion {{campaign}}. Je peux me désinscrire à tout moment.",
-    "organisation": {
-      "another": "Sélectionner une autre organisation",
-      "collectsEmail": "Vous n’avez pas de bulletin d’information et ne souhaitez pas collecter d’adresses électroniques ? (Vous pourrez vous-même masquer cette fonctionnalité sur votre site web) Cochez cette case :",
-      "collectsEmailHelper": "Je n’ai pas de newsletter. Je suis sûr que je ne veux pas d'une case à cocher pour la newsletter qui recueille des adresses électroniques que nous pouvons utiliser par la suite.",
-      "crm": "Quel logiciel de CRM utilisez-vous ?",
-      "doubleOptIn": "Mes supporters doivent s'inscrire pour recevoir la newsletter.",
-      "logged_in": "Vous êtes connecté sous <b>{{orgName}}</b> compte de l'organisation",
-      "network": "Mon organisation fait partie d'une organisation parapluie...",
-      "networkHelper": "Nous accueillons toutes les organisations !",
-      "organisationHelper": "De quelle partie de la famille êtes-vous ? Nous accueillons toutes les organisations !",
-      "remarks": "Avez-vous des commentaires sur l'outil à nous communiquer ?",
-      "sectionTitle": "Organisation"
+    "csv": "CSV",
+    "delete": "Supprimer",
+    "description": "Description d'une ligne",
+    "downloadCSV": "Télécharger le CSV",
+    "downloadCSWHelp": "Télécharger les données des partenaires au format CSV. Les coordonnées ne sont disponibles que pour les partenaires qui ont rejoint le réseau via l'URL.",
+    "edit": "Editer",
+    "enterOrgUrl": "Saisissez l'URL de votre organisation",
+    "export": {
+        "campaignDefault": "Toutes les campagnes",
+        "campaignLabel": "Campagne d'exportation",
+        "csv_help": "CSV est le format standard. Utilisez-le à moins que vous n'ayez spécifiquement besoin de JSON.",
+        "errorIncomplete": "Il y a eu une erreur, les données CSV sont incomplètes.",
+        "errorPermission": "Vous n'avez pas l'autorisation d'exporter des données pour cette organisation.",
+        "exportLabel": "Exportation",
+        "exportType": {
+            "activities": "Activités",
+            "activities_help": "Exporte les actions effectuées par les utilisateurs, telles que la signature, le partage, etc.",
+            "contacts": "Contacts",
+            "contacts_help": "Exporte uniquement les informations de contact."
+        },
+        "exporting": "Exportation",
+        "exportingWithCount": "Exportation {{count}}...",
+        "exportingWithErrors": "(pas de touche pour les actions {{count}} )",
+        "gdpr": {
+            "double_opt_in": "Double opt-in",
+            "double_opt_in_help": "Les supporters qui ont confirmé leur participation par l'intermédiaire de l'URL de confirmation du courrier électronique",
+            "opt_in": "Opt in",
+            "opt_in_help": "Les sympathisants qui ont choisi l'option \"opt-on\" sur un widget (bouton radio \"Oui, je veux recevoir des courriels\")",
+            "opt_out": "Refus de participer",
+            "opt_out_help": "Les supporters qui ne veulent pas recevoir de newsletter (bouton radio \"Non, je ne veux pas recevoir d'e-mails\" sur le widget ou URL d'exclusion dans l'e-mail).",
+            "opt_out_required": "*Veuillez indiquer que vous êtes conscient des conséquences.",
+            "opt_out_warning": "Je sais qu'il est illégal de contacter des utilisateurs qui n'ont pas explicitement donné leur consentement, sauf exceptions très limitées."
+        },
+        "gdprLabel": "GDPR",
+        "json_help": "Format JSON pour les intégrations avancées.",
+        "keyLabel": "Charger les clés de décryptage",
+        "key_help": "Si vos données sont cryptées, chargez la clé de cryptage avant l'exportation.",
+        "title": "Exporter les données des membres"
     },
-    "thanks": "Merci de vous joindre à cette campagne",
-    "title": "Vous êtes une organisation ou un mouvement social et vous souhaitez ajouter cette campagne sur votre site ?",
-    "user": {
-      "country": "Votre pays",
-      "emailAddress": "Votre adresse électronique",
-      "jobTitle": "Titre du poste",
-      "name": "Votre nom",
-      "phoneNumber": "Votre numéro de téléphone",
-      "phoneNumberHelper": "Y compris le code du pays",
-      "sectionTitle": "Vos coordonnées",
-      "socialAccount": "Vos médias sociaux",
-      "socialAccountHelper": "Sur Twitter/Instagram/Linkedin"
+    "extend": "Demande de prolongation",
+    "extensionHint": "En cliquant sur le bouton DEMANDE DE PROLONGATION, vous ouvrirez votre client de messagerie avec un message prérempli. N'hésitez pas à ajouter du contexte, mais conservez le nom de la campagne et la date demandée afin que nous puissions traiter votre demande.",
+    "externalPartner": "uniquement les partenaires externes",
+    "extraSupporters": "Supporteurs supplémentaires",
+    "format": "Format",
+    "hasSupporters": "A des partisans",
+    "invalidUrl": "Veuillez saisir une URL valide",
+    "invite": {
+        "another": "Inviter un autre membre de l'équipe",
+        "copied": "Copié !",
+        "copy": "Copier l'URL de l'invitation",
+        "default": "Tu es invité.e à rejoindre le compte {{org}} sur le tableau de bord \"Fix the Status Quo\".\n\nCette invitation sera valable pendant les prochaines 24 heures. Merci de l'accepter dès que possible.\n\nNous sommes ravis de te compter parmi nous !",
+        "emailHelper": "Nous vous enverrons un courriel d'invitation avec un lien pour vous rejoindre immédiatement.",
+        "message": "Bonjour, nous avons besoin de **vous** pour cette campagne, pourriez-vous nous rejoindre ?",
+        "messageLabel": "Message personnel pour l'invité",
+        "required": "L'adresse électronique est requise",
+        "roleLabel": "Sélectionner le niveau d'authentification",
+        "roles": {
+            "campaigner": {
+                "description": "Peut visualiser et gérer les actions, les supporters et les données de la campagne. Il n'est pas possible de modifier les paramètres de l'organisation ou d'exporter des données.",
+                "label": "Responsable de campagne"
+            },
+            "coordinator": {
+                "description": "Peut consulter les données des supporters, mais ne peut pas créer de campagnes, gérer les paramètres ou exporter des données.",
+                "label": "Coordinateur"
+            },
+            "owner": {
+                "description": "Accès administratif complet. Peut tout gérer, y compris les paramètres, les campagnes, les exportations et le cryptage.",
+                "label": "Propriétaire"
+            },
+            "translator": {
+                "description": "Modifier le texte de la campagne",
+                "label": "Traducteur"
+            }
+        },
+        "sent": "Invitation envoyée à {{email}}",
+        "sentInstructions": "Vous pouvez également partager directement le lien ci-dessous :",
+        "subject": "Invitation à rejoindre {{org}} sur le tableau de bord \"Fix the Status Quo\".",
+        "title": "Inviter à Rejoindre {{org}}",
+        "tooltip": "Note : Seul le \"propriétaire\" pourra exporter les données des supporters.",
+        "translator": "Bonjour,\n\nNous vous invitons à collaborer à la traduction et à l'amélioration d'une lettre de campagne pour votre pays. Votre compréhension du contexte politique local serait précieuse, non seulement pour la traduction, mais aussi pour s'assurer que le message trouve un écho efficace auprès des sympathisants.\n\nLa lettre est structurée en plusieurs sections, chacune comportant plusieurs variantes. Les partisans recevront des versions assemblées de manière aléatoire afin de maximiser l'engagement et d'éviter que les destinataires ne les rejettent.\n\nDès que vous aurez accepté l'invitation, vous pourrez accéder à la lettre [ici]({{location}}). **N'oubliez pas de sauvegarder vos modifications !\n\nUne fois vos contributions terminées, veuillez nous en informer ainsi que le coordinateur afin que nous puissions déployer les mises à jour.\n\nNous apprécions votre temps et votre expertise - il s'agit d'un effort partagé pour renforcer l'impact de la campagne.\n\n**Pour des raisons de sécurité, votre lien d'accès à l'invitation expirera dans 24 heures.",
+        "translatorTitle": "Invitation à rejoindre {{org}} en tant que traducteur"
     },
-    "verify": "Votre adresse électronique n'est pas encore vérifiée. Veuillez vérifier votre e-mail et cliquer sur le lien de confirmation pour continuer.",
-    "welcome": "Bienvenue dans l'espace partenaires' ; de cette campagne coordonnée par {{coordinator}}."
-  },
-  "save": "Économiser",
-  "send": "Envoyer",
-  "step": {
-    "create_org": "Créez votre organisation",
-    "done": "Prenez votre widget",
-    "join_campaign": "Rejoindre la campagne",
-    "login": "Votre compte",
-    "verify": "Vérifiez votre e-mail"
-  },
-  "supporters": "Les soutiens",
-  "widget": {
-    "edit_icon": "Paramètres pour {{id}}",
-    "lang": "Langue du widget",
-    "shareLink": "Lien partageable",
-    "stats_icon": "Stats pour {{id}}"
-  }
+    "join": {
+        "goal": "Combien de personnes pensez-vous que votre site Web va susciter des actions ?",
+        "goalHelper": "Cette estimation ne sera vue que par le coordinateur... et nous savons qu’elle est difficile à estimer.",
+        "request": "Prévoyez-vous un mailing dédié à vos supporters ? Prévoyez-vous également des activités dans les médias sociaux, y compris des publicités payantes ?",
+        "requestHelper": "pour nous aider aider à organiser cette campagne"
+    },
+    "joinedAt": "Depuis",
+    "json": "JSON",
+    "languages": "Langues",
+    "mainLanguage": "Langue principale",
+    "mainLanguageHelper": "Vous pourrez choisir différentes langues pour vos widgets",
+    "mineOnly": "uniquement de mon organisation",
+    "month": "Mois",
+    "mttEnds": "MTT se termine à : {{date}}",
+    "newEnd": "Nouvelle date de fin",
+    "noPartnersMatch": "Aucun partenaire ne correspond aux filtres sélectionnés.",
+    "onboarding": {
+        "done": "Vous recevrez un message de confirmation par e-mail. Vous pouvez d'ores et déjà intégrer une version de test du <1>widget sur votre site web</1> ;",
+        "embargo": "Embargo",
+        "embargoHelper": "Je reconnais que le matériel de la campagne fait l'objet d'un embargo strict jusqu'à nouvel ordre. Je m'engage à NE PAS PARTAGER ce matériel avec quiconque en dehors de mon organisation.",
+        "intro": "Pour accroître notre impact, nous avons besoin d'une large coalition et nous avons essayé de faire en sorte que vous puissiez la rejoindre le plus simplement possible.",
+        "login": "Pour commencer, vous devez vous inscrire ou vous connecter, si vous êtes déjà inscrit.",
+        "mailling": "Liste de diffusion",
+        "maillingHelper": "En soumettant ce formulaire, j'accepte d'être ajouté à la liste de diffusion {{campaign}}. Je peux me désinscrire à tout moment.",
+        "organisation": {
+            "another": "Sélectionner une autre organisation",
+            "collectsEmail": "Vous n’avez pas de bulletin d’information et ne souhaitez pas collecter d’adresses électroniques ? (Vous pourrez vous-même masquer cette fonctionnalité sur votre site web) Cochez cette case :",
+            "collectsEmailHelper": "Je n’ai pas de newsletter. Je suis sûr que je ne veux pas d'une case à cocher pour la newsletter qui recueille des adresses électroniques que nous pouvons utiliser par la suite.",
+            "crm": "Quel logiciel de CRM utilisez-vous ?",
+            "doubleOptIn": "Mes supporters doivent s'inscrire pour recevoir la newsletter.",
+            "logged_in": "Vous êtes connecté sous <b>{{orgName}}</b> compte de l'organisation",
+            "network": "Mon organisation fait partie d'une organisation parapluie...",
+            "networkHelper": "Nous accueillons toutes les organisations !",
+            "organisationHelper": "De quelle partie de la famille êtes-vous ? Nous accueillons toutes les organisations !",
+            "remarks": "Avez-vous des commentaires sur l'outil à nous communiquer ?",
+            "sectionTitle": "Organisation"
+        },
+        "thanks": "Merci de vous joindre à cette campagne",
+        "title": "Vous êtes une organisation ou un mouvement social et vous souhaitez ajouter cette campagne sur votre site ?",
+        "user": {
+            "country": "Votre pays",
+            "emailAddress": "Votre adresse électronique",
+            "jobTitle": "Titre du poste",
+            "name": "Votre nom",
+            "phoneNumber": "Votre numéro de téléphone",
+            "phoneNumberHelper": "Y compris le code du pays",
+            "sectionTitle": "Vos coordonnées",
+            "socialAccount": "Vos médias sociaux",
+            "socialAccountHelper": "Sur Twitter/Instagram/Linkedin"
+        },
+        "verify": "Votre adresse électronique n'est pas encore vérifiée. Veuillez vérifier votre e-mail et cliquer sur le lien de confirmation pour continuer.",
+        "warning": {
+            "is_coordinator": "Vous ne pouvez pas rejoindre une campagne sous le compte de **{{org}}**, c'est le coordinateur de la campagne **{{campaign}}**.",
+            "is_member": "Vous êtes membre de l'organisation **{{org}}** qui mène cette campagne !",
+            "is_partner": "👋 Hey stop ! Vous êtes déjà un partenaire de cette campagne ! Cela n'a pas de sens pour vous de vous joindre à nouveau !"
+        },
+        "welcome": "Bienvenue dans l'espace partenaires' ; de cette campagne coordonnée par {{coordinator}}."
+    },
+    "orgDuplicateError": "Votre organisation utilise déjà Proca pour une autre campagne. Si vous connaissez le membre de l'équipe qui l'a créée, demandez-lui de vous inviter, sinon",
+    "orgName": "Nom de votre organisation",
+    "organisation": "Organisation",
+    "other": "Autres",
+    "partnerJoinLink": "Lien pour que les partenaires rejoignent la campagne",
+    "partners": "partenaires",
+    "recentActions": "Actions menées au cours de la semaine écoulée",
+    "refreshMetadata": "Mettre à jour les coordonnées de votre organisation",
+    "requestExtension": "Demande de prolongation du MTT pour {{campaignName}}",
+    "save": "Économiser",
+    "send": "Envoyer",
+    "startCampaign": "Lancez votre campagne",
+    "startFromTemplate": "Démarrez votre campagne à partir d'un modèle",
+    "step": {
+        "configure_org": "Votre organisation",
+        "create_org": "Créez votre organisation",
+        "done": "Prenez votre widget",
+        "join_campaign": "Rejoindre la campagne",
+        "login": "Votre compte",
+        "org_error": "Erreur",
+        "verify": "Vérifiez votre e-mail"
+    },
+    "supporters": "Les soutiens",
+    "supporters.tooltip": "Nombre total d'actions dédupliquées",
+    "supportersHelp": "Nombre de supporters uniques et dédupliqués",
+    "topCampaignsTitle": "Campagnes les plus actives",
+    "total": "Total",
+    "unusedOnly": "uniquement les widgets inutilisés",
+    "website": "Site web",
+    "websiteHelper": "Entrez le site web de votre organisation pour commencer",
+    "week": "Semaine",
+    "widget": {
+        "edit_icon": "Paramètres pour {{id}}",
+        "lang": "Langue du widget",
+        "shareLink": "Lien partageable",
+        "shareable": "Lien à partager",
+        "stats_icon": "Stats pour {{id}}",
+        "test": "Le widget est en mode test"
+    }
 }

@@ -1,140 +1,223 @@
 {
-  "action": {
-    "mail2target": "Gửi email đến đối tượng mục tiêu",
-    "register": "Đăng ký",
-    "share": "Chia sẻ trên mạng xã hội"
-  },
-  "cancel": "Hủy",
-  "close": "Đóng",
-  "createOrg": {
-    "intro": "Cách nhanh nhất là bắt đầu với tài khoản Twitter của tổ chức của bạn (nếu bạn có nhiều tài khoản, hãy chọn một tài khoản).",
-    "manual": "Chuyển sang điền thông tin thủ công",
-    "noTwitter": "Tổ chức của tôi không có tài khoản Twitter."
-  },
-  "csv": "CSV",
-  "delete": "Xóa",
-  "edit": "Chỉnh sửa",
-  "export": {
-    "campaignLabel": "Chiến dịch xuất khẩu",
-    "csv_help": "CSV là định dạng tiêu chuẩn. Sử dụng định dạng này trừ khi bạn cần cụ thể định dạng JSON.",
-    "errorIncomplete": "Đã xảy ra lỗi, dữ liệu CSV không đầy đủ.",
-    "errorPermission": "Bạn không có quyền xuất dữ liệu cho tổ chức này.",
-    "exportLabel": "Xuất khẩu",
-    "exportType": {
-      "activities": "Hoạt động",
-      "activities_help": "Xuất các hành động mà người dùng thực hiện, chẳng hạn như ký tên, chia sẻ, v.v.",
-      "contacts": "Liên hệ",
-      "contacts_help": "Chỉ xuất thông tin liên hệ."
+    "Customise": "Tùy chỉnh",
+    "Fields": "Các lĩnh vực",
+    "Required": "Yêu cầu",
+    "Show": "Hiển thị",
+    "Stats": "Thống kê",
+    "Switch to fill the details manually": "Chuyển sang điền thông tin thủ công",
+    "Twitter Account": "Tài khoản Twitter",
+    "Used to fill the details of your organisation": "Dùng để điền thông tin chi tiết về tổ chức của bạn.",
+    "Used to pre-fill name, description and logo of your organisation": "Dùng để điền sẵn tên, mô tả và logo của tổ chức của bạn.",
+    "View your widget for {{org}}": "Xem widget của bạn cho {{org}}",
+    "You can register an new organisation to join the coalition": "Bạn có thể đăng ký một tổ chức mới để tham gia liên minh.",
+    "You can update your organisation's details": "Bạn có thể cập nhật thông tin của tổ chức.",
+    "action": {
+        "donate": "Đóng góp",
+        "email": "Email",
+        "mail2target": "Gửi email đến đối tượng mục tiêu",
+        "petition": "Đơn kiến nghị",
+        "pledge": "Lời cam kết",
+        "register": "Đăng ký",
+        "share": "Chia sẻ trên mạng xã hội",
+        "signature": "Chữ ký",
+        "twitter_click": "Tweet để nhắm mục tiêu"
     },
-    "exporting": "Xuất khẩu",
-    "exportingWithCount": "Xuất khẩu {{count}}...",
-    "exportingWithErrors": "(Không có khóa cho các hành động \" {{count}} \")",
-    "gdpr": {
-      "double_opt_in": "Xác nhận hai bước",
-      "double_opt_in_help": "Những người ủng hộ đã xác nhận sự tham gia của mình thông qua liên kết xác nhận qua email.",
-      "opt_in": "Đăng ký tham gia",
-      "opt_in_help": "Người ủng hộ đã chọn tùy chọn \"Đồng ý\" trên widget (nút radio \"Có, tôi muốn nhận email\")",
-      "opt_out": "Từ chối tham gia",
-      "opt_out_help": "Người ủng hộ không muốn nhận bản tin (nút radio \"Không, tôi không muốn nhận email\" trên widget hoặc liên kết hủy đăng ký trong email)."
-    },
-    "gdprLabel": "Quy định chung về bảo vệ dữ liệu (GDPR)",
-    "json_help": "Định dạng JSON cho các tích hợp nâng cao.",
-    "keyLabel": "Tải các khóa giải mã",
-    "key_help": "Nếu dữ liệu của bạn được mã hóa, hãy tải khóa mã hóa trước khi xuất.",
-    "title": "Xuất dữ liệu thành viên"
-  },
-  "externalPartner": "chỉ các đối tác bên ngoài",
-  "format": "Định dạng",
-  "invite": {
-    "another": "Mời một thành viên khác trong nhóm",
+    "actions": "Các hành động",
+    "activePartners": "Đối tác tích cực",
+    "activePartners.tooltip": "Số lượng tổ chức đối tác có hơn 20 người ủng hộ",
+    "addPetition": "Thêm kiến nghị",
+    "all": "Tất cả",
+    "campaignFromTemplate": "Thêm chiến dịch từ mẫu",
+    "campaignsPageTitle": "Các chiến dịch mà bạn quản lý hoặc là đối tác",
+    "cancel": "Hủy",
+    "close": "Đóng",
+    "contact": "Liên hệ",
+    "contactSupport": "liên hệ bộ phận hỗ trợ",
     "copied": "Đã sao chép!",
-    "copy": "Sao chép URL lời mời",
-    "default": "Bạn được mời tham gia tài khoản \" {{org}} \" trên bảng điều khiển \"Fix the Status Quo\".\n\nMời này sẽ có hiệu lực trong vòng 24 giờ tới. Vui lòng chấp nhận ngay khi có thể.\n\nChúng tôi rất hân hạnh được chào đón bạn!",
-    "emailHelper": "Chúng tôi sẽ gửi email mời kèm theo liên kết để tham gia ngay lập tức.",
-    "messageLabel": "Thông điệp cá nhân dành cho người được mời",
-    "required": "Địa chỉ email là bắt buộc.",
-    "roleLabel": "Chọn mức độ xác thực",
-    "roles": {
-      "campaigner": {
-        "description": "Có thể xem và quản lý các hoạt động, người ủng hộ và dữ liệu chiến dịch. Không thể thay đổi cài đặt tổ chức hoặc xuất dữ liệu.",
-        "label": "Người vận động"
-      },
-      "coordinator": {
-        "description": "Có thể xem dữ liệu người ủng hộ nhưng không thể tạo chiến dịch, quản lý cài đặt hoặc xuất dữ liệu.",
-        "label": "Trưởng nhóm"
-      },
-      "owner": {
-        "description": "Quyền truy cập quản trị đầy đủ. Có thể quản lý mọi thứ, bao gồm cài đặt, chiến dịch, xuất dữ liệu và mã hóa.",
-        "label": "Chủ sở hữu"
-      },
-      "translator": {
-        "description": "Chỉnh sửa nội dung chiến dịch",
-        "label": "Người dịch"
-      }
+    "copy": "Sao chép vào khay nhớ tạm",
+    "country": "Quốc gia",
+    "countryHelper": "Giúp chúng tôi xác định vị trí của các nhà ủng hộ",
+    "countryRequired": "Phải điền quốc gia",
+    "create": "Tạo",
+    "createOrg": {
+        "intro": "Cách nhanh nhất là bắt đầu với tài khoản Twitter của tổ chức của bạn (nếu bạn có nhiều tài khoản, hãy chọn một tài khoản).",
+        "manual": "Chuyển sang điền thông tin thủ công",
+        "noTwitter": "Tổ chức của tôi không có tài khoản Twitter."
     },
-    "sent": "Mời tham dự đã được gửi đến {{email}}",
-    "sentInstructions": "Bạn cũng có thể chia sẻ trực tiếp liên kết bên dưới:",
-    "subject": "Mời tham gia \" {{org}} \" trên bảng điều khiển \"Fix the Status Quo\"",
-    "title": "Mời tham gia {{org}}",
-    "tooltip": "Lưu ý: Chỉ 'chủ sở hữu' mới có thể xuất dữ liệu người ủng hộ.",
-    "translator": "Chào bạn,  \n\nChúng tôi liên hệ để mời bạn hợp tác trong việc dịch và hoàn thiện một lá thư chiến dịch cho quốc gia của bạn. Hiểu biết của bạn về bối cảnh chính trị địa phương sẽ rất hữu ích — không chỉ trong việc dịch thuật, mà còn để đảm bảo thông điệp được truyền tải hiệu quả đến các nhà tài trợ.  \n\nLá thư được chia thành nhiều phần, mỗi phần có nhiều biến thể. Các nhà tài trợ sẽ nhận được các phiên bản được sắp xếp ngẫu nhiên để tối đa hóa sự tương tác và tránh bị người nhận bỏ qua.\n\nNgay sau khi bạn chấp nhận lời mời, bạn có thể truy cập thư [tại đây]({{location}}). **Đừng quên lưu lại sau khi bạn đã thực hiện các thay đổi!**  \n\nKhi các đóng góp của bạn hoàn tất, vui lòng thông báo cho chúng tôi và người điều phối để chúng tôi có thể triển khai các cập nhật.\n\nChúng tôi đánh giá cao thời gian và chuyên môn của bạn — đây là nỗ lực chung để tăng cường tác động của chiến dịch.\n\n**Vì lý do bảo mật, liên kết truy cập lời mời của bạn sẽ hết hạn sau 24 giờ.**",
-    "translatorTitle": "Mời tham gia {{org}} với tư cách là dịch giả."
-  },
-  "join": {
-    "goal": "Bạn dự kiến có bao nhiêu người sẽ thực hiện hành động thông qua trang web của bạn?",
-    "goalHelper": "Dự đoán này chỉ được hiển thị cho người điều phối… và chúng tôi biết rằng việc ước tính là rất khó khăn.",
-    "request": "Bạn có kế hoạch gửi email chuyên biệt cho các nhà tài trợ của mình không? Bạn cũng có kế hoạch thực hiện các hoạt động trên mạng xã hội, bao gồm quảng cáo trả phí không?",
-    "requestHelper": "Để giúp chúng tôi lập kế hoạch cho chiến dịch này."
-  },
-  "json": "JSON",
-  "onboarding": {
-    "done": "Bạn sẽ nhận được một thông báo xác nhận qua email. Bạn có thể nhúng phiên bản thử nghiệm của widget &lt;1&gt; trên trang web của mình&lt;/1&gt;",
-    "intro": "Để tăng cường tác động của chúng ta, chúng ta cần một liên minh rộng lớn và chúng ta đã cố gắng làm cho việc tham gia vào liên minh này trở nên đơn giản nhất có thể.",
-    "login": "Đăng ký tài khoản người dùng hoặc đăng nhập bằng thông tin tài khoản mạng xã hội hoặc email của bạn. Đây là tài khoản cá nhân của bạn, bạn có thể thiết lập tổ chức của mình sau khi đăng ký.",
-    "mailling": "Danh sách gửi thư",
-    "maillingHelper": "Bằng cách gửi biểu mẫu này, tôi đồng ý được thêm vào danh sách gửi thư của {{campaign}}. Tôi có thể hủy đăng ký bất cứ lúc nào.",
-    "organisation": {
-      "another": "Chọn một tổ chức khác",
-      "collectsEmail": "Bạn không có bản tin và không muốn thu thập địa chỉ email? (Bạn có thể ẩn tính năng này trên trang web của mình) Tích vào ô này:",
-      "collectsEmailHelper": "Tôi không có bản tin. Tôi chắc chắn không muốn có ô tick-box cho bản tin để thu thập địa chỉ email mà chúng ta có thể sử dụng sau này.",
-      "crm": "Bạn đang sử dụng phần mềm CRM nào?",
-      "doubleOptIn": "Người ủng hộ của tôi cần phải xác nhận hai lần để nhận bản tin.",
-      "logged_in": "Bạn đã đăng nhập bằng tài khoản tổ chức <b>{{orgName}}</b> .",
-      "network": "Tổ chức của tôi là một phần của tổ chức mẹ...",
-      "networkHelper": "Chúng tôi chào đón tất cả các tổ chức!",
-      "organisationHelper": "Bạn thuộc nhánh nào trong gia đình? Chúng tôi chào đón tất cả các tổ chức!",
-      "remarks": "Bạn có ý kiến gì về công cụ này muốn chia sẻ với chúng tôi không?",
-      "sectionTitle": "Tổ chức"
+    "csv": "CSV",
+    "delete": "Xóa",
+    "description": "Mô tả ngắn gọn",
+    "downloadCSV": "Tải xuống tệp CSV",
+    "downloadCSWHelp": "Tải xuống dữ liệu đối tác dưới dạng tệp CSV. Thông tin liên hệ chỉ có sẵn đối với các đối tác đã tham gia qua liên kết URL.",
+    "edit": "Chỉnh sửa",
+    "enterOrgUrl": "Nhập URL của tổ chức bạn",
+    "export": {
+        "campaignDefault": "Tất cả các chiến dịch",
+        "campaignLabel": "Chiến dịch xuất khẩu",
+        "csv_help": "CSV là định dạng tiêu chuẩn. Sử dụng định dạng này trừ khi bạn cần cụ thể định dạng JSON.",
+        "errorIncomplete": "Đã xảy ra lỗi, dữ liệu CSV không đầy đủ.",
+        "errorPermission": "Bạn không có quyền xuất dữ liệu cho tổ chức này.",
+        "exportLabel": "Xuất khẩu",
+        "exportType": {
+            "activities": "Hoạt động",
+            "activities_help": "Xuất các hành động mà người dùng thực hiện, chẳng hạn như ký tên, chia sẻ, v.v.",
+            "contacts": "Liên hệ",
+            "contacts_help": "Chỉ xuất thông tin liên hệ."
+        },
+        "exporting": "Xuất khẩu",
+        "exportingWithCount": "Xuất khẩu {{count}}...",
+        "exportingWithErrors": "(Không có khóa cho các hành động \" {{count}} \")",
+        "gdpr": {
+            "double_opt_in": "Xác nhận hai bước",
+            "double_opt_in_help": "Những người ủng hộ đã xác nhận sự tham gia của mình thông qua liên kết xác nhận qua email.",
+            "opt_in": "Đăng ký tham gia",
+            "opt_in_help": "Người ủng hộ đã chọn tùy chọn \"Đồng ý\" trên widget (nút radio \"Có, tôi muốn nhận email\")",
+            "opt_out": "Từ chối tham gia",
+            "opt_out_help": "Người ủng hộ không muốn nhận bản tin (nút radio \"Không, tôi không muốn nhận email\" trên widget hoặc liên kết hủy đăng ký trong email).",
+            "opt_out_required": "*Vui lòng xác nhận rằng bạn đã hiểu rõ về các hậu quả.",
+            "opt_out_warning": "Tôi biết rằng việc liên hệ với người dùng mà không có sự đồng ý rõ ràng của họ là vi phạm pháp luật, trừ khi có những trường hợp ngoại lệ rất hạn chế."
+        },
+        "gdprLabel": "Quy định chung về bảo vệ dữ liệu (GDPR)",
+        "json_help": "Định dạng JSON cho các tích hợp nâng cao.",
+        "keyLabel": "Tải các khóa giải mã",
+        "key_help": "Nếu dữ liệu của bạn được mã hóa, hãy tải khóa mã hóa trước khi xuất.",
+        "title": "Xuất dữ liệu thành viên"
     },
-    "thanks": "Cảm ơn bạn đã tham gia chiến dịch này.",
-    "title": "Bạn là tổ chức hoặc phong trào xã hội muốn thêm chiến dịch này vào trang web của mình?",
-    "user": {
-      "country": "Quốc gia của bạn",
-      "emailAddress": "Địa chỉ email của bạn",
-      "jobTitle": "Chức danh công việc",
-      "name": "Tên của bạn",
-      "phoneNumber": "Số điện thoại của bạn",
-      "phoneNumberHelper": "Bao gồm mã quốc gia",
-      "sectionTitle": "Thông tin liên hệ của bạn",
-      "socialAccount": "Mạng xã hội của bạn",
-      "socialAccountHelper": "Trên Twitter/Instagram/LinkedIn"
+    "extend": "Yêu cầu gia hạn",
+    "extensionHint": "Khi nhấp vào “YÊU CẦU GIA HẠN”, ứng dụng email của bạn sẽ được mở ra với một nội dung thư đã được điền sẵn. Bạn có thể bổ sung thêm thông tin nếu cần, nhưng vui lòng giữ nguyên tên chiến dịch và ngày gia hạn để chúng tôi có thể xử lý yêu cầu của bạn.",
+    "externalPartner": "chỉ các đối tác bên ngoài",
+    "extraSupporters": "Những người ủng hộ mới",
+    "format": "Định dạng",
+    "hasSupporters": "Có người ủng hộ",
+    "invalidUrl": "Vui lòng nhập một URL hợp lệ",
+    "invite": {
+        "another": "Mời một thành viên khác trong nhóm",
+        "copied": "Đã sao chép!",
+        "copy": "Sao chép URL lời mời",
+        "default": "Bạn được mời tham gia tài khoản \" {{org}} \" trên bảng điều khiển \"Fix the Status Quo\".\n\nMời này sẽ có hiệu lực trong vòng 24 giờ tới. Vui lòng chấp nhận ngay khi có thể.\n\nChúng tôi rất hân hạnh được chào đón bạn!",
+        "emailHelper": "Chúng tôi sẽ gửi email mời kèm theo liên kết để tham gia ngay lập tức.",
+        "messageLabel": "Thông điệp cá nhân dành cho người được mời",
+        "required": "Địa chỉ email là bắt buộc.",
+        "roleLabel": "Chọn mức độ xác thực",
+        "roles": {
+            "campaigner": {
+                "description": "Có thể xem và quản lý các hoạt động, người ủng hộ và dữ liệu chiến dịch. Không thể thay đổi cài đặt tổ chức hoặc xuất dữ liệu.",
+                "label": "Người vận động"
+            },
+            "coordinator": {
+                "description": "Có thể xem dữ liệu người ủng hộ nhưng không thể tạo chiến dịch, quản lý cài đặt hoặc xuất dữ liệu.",
+                "label": "Trưởng nhóm"
+            },
+            "owner": {
+                "description": "Quyền truy cập quản trị đầy đủ. Có thể quản lý mọi thứ, bao gồm cài đặt, chiến dịch, xuất dữ liệu và mã hóa.",
+                "label": "Chủ sở hữu"
+            },
+            "translator": {
+                "description": "Chỉnh sửa nội dung chiến dịch",
+                "label": "Người dịch"
+            }
+        },
+        "sent": "Mời tham dự đã được gửi đến {{email}}",
+        "sentInstructions": "Bạn cũng có thể chia sẻ trực tiếp liên kết bên dưới:",
+        "subject": "Mời tham gia \" {{org}} \" trên bảng điều khiển \"Fix the Status Quo\"",
+        "title": "Mời tham gia {{org}}",
+        "tooltip": "Lưu ý: Chỉ 'chủ sở hữu' mới có thể xuất dữ liệu người ủng hộ.",
+        "translator": "Chào bạn,  \n\nChúng tôi liên hệ để mời bạn hợp tác trong việc dịch và hoàn thiện một lá thư chiến dịch cho quốc gia của bạn. Hiểu biết của bạn về bối cảnh chính trị địa phương sẽ rất hữu ích — không chỉ trong việc dịch thuật, mà còn để đảm bảo thông điệp được truyền tải hiệu quả đến các nhà tài trợ.  \n\nLá thư được chia thành nhiều phần, mỗi phần có nhiều biến thể. Các nhà tài trợ sẽ nhận được các phiên bản được sắp xếp ngẫu nhiên để tối đa hóa sự tương tác và tránh bị người nhận bỏ qua.\n\nNgay sau khi bạn chấp nhận lời mời, bạn có thể truy cập thư [tại đây]({{location}}). **Đừng quên lưu lại sau khi bạn đã thực hiện các thay đổi!**  \n\nKhi các đóng góp của bạn hoàn tất, vui lòng thông báo cho chúng tôi và người điều phối để chúng tôi có thể triển khai các cập nhật.\n\nChúng tôi đánh giá cao thời gian và chuyên môn của bạn — đây là nỗ lực chung để tăng cường tác động của chiến dịch.\n\n**Vì lý do bảo mật, liên kết truy cập lời mời của bạn sẽ hết hạn sau 24 giờ.**",
+        "translatorTitle": "Mời tham gia {{org}} với tư cách là dịch giả."
     },
-    "verify": "Email của bạn chưa được xác minh. Vui lòng kiểm tra email của bạn và nhấp vào liên kết xác minh để tiếp tục.",
-    "welcome": "Chào mừng đến với khu vực dành cho đối tác của chiến dịch này do [tên tổ chức/đơn vị] điều phối. {{coordinator}}"
-  },
-  "save": "Lưu",
-  "send": "Gửi",
-  "step": {
-    "create_org": "Tạo tổ chức của bạn",
-    "done": "Lấy widget của bạn",
-    "join_campaign": "Tham gia chiến dịch",
-    "login": "Tài khoản của bạn",
-    "verify": "Xác minh email của bạn"
-  },
-  "supporters": "Người ủng hộ",
-  "widget": {
-    "edit_icon": "Cài đặt cho {{id}}",
-    "lang": "Ngôn ngữ của widget",
-    "stats_icon": "Thống kê cho {{id}}"
-  }
+    "join": {
+        "goal": "Bạn dự kiến có bao nhiêu người sẽ thực hiện hành động thông qua trang web của bạn?",
+        "goalHelper": "Dự đoán này chỉ được hiển thị cho người điều phối… và chúng tôi biết rằng việc ước tính là rất khó khăn.",
+        "request": "Bạn có kế hoạch gửi email chuyên biệt cho các nhà tài trợ của mình không? Bạn cũng có kế hoạch thực hiện các hoạt động trên mạng xã hội, bao gồm quảng cáo trả phí không?",
+        "requestHelper": "Để giúp chúng tôi lập kế hoạch cho chiến dịch này."
+    },
+    "joinedAt": "Kể từ khi",
+    "json": "JSON",
+    "languages": "Ngôn ngữ",
+    "mainLanguage": "Ngôn ngữ chính",
+    "mainLanguageHelper": "Bạn có thể chọn các ngôn ngữ khác nhau cho các tiện ích của mình",
+    "mineOnly": "Chỉ từ tổ chức của tôi",
+    "month": "Tháng",
+    "mttEnds": "MTT kết thúc vào lúc: {{date}}",
+    "newEnd": "Ngày kết thúc mới",
+    "noPartnersMatch": "Không có đối tác nào phù hợp với các tiêu chí đã chọn.",
+    "onboarding": {
+        "done": "Bạn sẽ nhận được một thông báo xác nhận qua email. Bạn có thể nhúng phiên bản thử nghiệm của widget &lt;1&gt; trên trang web của mình&lt;/1&gt;",
+        "embargo": "Lệnh cấm vận",
+        "embargoHelper": "Tôi xác nhận rằng các tài liệu chiến dịch được bảo mật tuyệt đối cho đến khi có thông báo mới. Tôi đồng ý KHÔNG CHIA SẺ các tài liệu này với bất kỳ ai bên ngoài tổ chức của tôi.",
+        "intro": "Để tăng cường tác động của chúng ta, chúng ta cần một liên minh rộng lớn và chúng ta đã cố gắng làm cho việc tham gia vào liên minh này trở nên đơn giản nhất có thể.",
+        "login": "Đăng ký tài khoản người dùng hoặc đăng nhập bằng thông tin tài khoản mạng xã hội hoặc email của bạn. Đây là tài khoản cá nhân của bạn, bạn có thể thiết lập tổ chức của mình sau khi đăng ký.",
+        "mailling": "Danh sách gửi thư",
+        "maillingHelper": "Bằng cách gửi biểu mẫu này, tôi đồng ý được thêm vào danh sách gửi thư của {{campaign}}. Tôi có thể hủy đăng ký bất cứ lúc nào.",
+        "organisation": {
+            "another": "Chọn một tổ chức khác",
+            "collectsEmail": "Bạn không có bản tin và không muốn thu thập địa chỉ email? (Bạn có thể ẩn tính năng này trên trang web của mình) Tích vào ô này:",
+            "collectsEmailHelper": "Tôi không có bản tin. Tôi chắc chắn không muốn có ô tick-box cho bản tin để thu thập địa chỉ email mà chúng ta có thể sử dụng sau này.",
+            "crm": "Bạn đang sử dụng phần mềm CRM nào?",
+            "doubleOptIn": "Người ủng hộ của tôi cần phải xác nhận hai lần để nhận bản tin.",
+            "logged_in": "Bạn đã đăng nhập bằng tài khoản tổ chức <b>{{orgName}}</b> .",
+            "network": "Tổ chức của tôi là một phần của tổ chức mẹ...",
+            "networkHelper": "Chúng tôi chào đón tất cả các tổ chức!",
+            "organisationHelper": "Bạn thuộc nhánh nào trong gia đình? Chúng tôi chào đón tất cả các tổ chức!",
+            "remarks": "Bạn có ý kiến gì về công cụ này muốn chia sẻ với chúng tôi không?",
+            "sectionTitle": "Tổ chức"
+        },
+        "thanks": "Cảm ơn bạn đã tham gia chiến dịch này.",
+        "title": "Bạn là tổ chức hoặc phong trào xã hội muốn thêm chiến dịch này vào trang web của mình?",
+        "user": {
+            "country": "Quốc gia của bạn",
+            "emailAddress": "Địa chỉ email của bạn",
+            "jobTitle": "Chức danh công việc",
+            "name": "Tên của bạn",
+            "phoneNumber": "Số điện thoại của bạn",
+            "phoneNumberHelper": "Bao gồm mã quốc gia",
+            "sectionTitle": "Thông tin liên hệ của bạn",
+            "socialAccount": "Mạng xã hội của bạn",
+            "socialAccountHelper": "Trên Twitter/Instagram/LinkedIn"
+        },
+        "verify": "Email của bạn chưa được xác minh. Vui lòng kiểm tra email của bạn và nhấp vào liên kết xác minh để tiếp tục.",
+        "warning": {
+            "is_coordinator": "Bạn không thể tham gia chiến dịch dưới tài khoản của **{{org}}**, đây là tài khoản của người điều phối chiến dịch **{{campaign}}**.",
+            "is_member": "Bạn là thành viên của tổ chức **{{org}}** đang tổ chức chiến dịch này!"
+        },
+        "welcome": "Chào mừng đến với khu vực dành cho đối tác của chiến dịch này do [tên tổ chức/đơn vị] điều phối. {{coordinator}}"
+    },
+    "orgDuplicateError": "Tổ chức của bạn hiện đang sử dụng Proca cho một chiến dịch khác. Nếu bạn biết thành viên trong nhóm đã tạo chiến dịch đó, hãy nhờ họ mời bạn tham gia; nếu không thì",
+    "orgName": "Tên tổ chức của quý vị",
+    "organisation": "Tổ chức",
+    "other": "Khác",
+    "partnerJoinLink": "Liên kết dành cho các đối tác tham gia chiến dịch",
+    "partners": "đối tác",
+    "recentActions": "Các hoạt động trong tuần qua",
+    "refreshMetadata": "Cập nhật thông tin chi tiết về tổ chức của bạn",
+    "requestExtension": "Yêu cầu gia hạn MTT cho {{campaignName}}",
+    "save": "Lưu",
+    "send": "Gửi",
+    "startCampaign": "Bắt đầu chiến dịch của bạn",
+    "startFromTemplate": "Bắt đầu chiến dịch của bạn từ mẫu",
+    "step": {
+        "configure_org": "Tổ chức của bạn",
+        "create_org": "Tạo tổ chức của bạn",
+        "done": "Lấy widget của bạn",
+        "join_campaign": "Tham gia chiến dịch",
+        "login": "Tài khoản của bạn",
+        "org_error": "Lỗi",
+        "verify": "Xác minh email của bạn"
+    },
+    "supporters": "Người ủng hộ",
+    "supporters.tooltip": "Tổng số thao tác đã loại trừ trùng lặp",
+    "supportersHelp": "Số lượng người ủng hộ duy nhất (đã loại trừ trùng lặp)",
+    "topCampaignsTitle": "Các chiến dịch tích cực nhất",
+    "total": "Tổng cộng",
+    "unusedOnly": "chỉ các widget chưa được sử dụng",
+    "website": "Trang web",
+    "websiteHelper": "Hãy nhập địa chỉ trang web của tổ chức bạn để bắt đầu",
+    "week": "Tuần",
+    "widget": {
+        "edit_icon": "Cài đặt cho {{id}}",
+        "lang": "Ngôn ngữ của widget",
+        "shareable": "Liên kết có thể chia sẻ",
+        "stats_icon": "Thống kê cho {{id}}",
+        "test": "Widget đang ở chế độ thử nghiệm"
+    }
 }

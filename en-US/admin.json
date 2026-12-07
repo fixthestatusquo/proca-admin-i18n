@@ -1,140 +1,223 @@
 {
-  "action": {
-    "mail2target": "Mail to target",
-    "register": "Register",
-    "share": "Share on social media"
-  },
-  "cancel": "Cancel",
-  "close": "Close",
-  "createOrg": {
-    "intro": "The fastest is to start with the twitter account of your organisation (if you have several, pick one)",
-    "manual": "Switch to fill the details manually",
-    "noTwitter": "My organisation isn't on twitter"
-  },
-  "csv": "CSV",
-  "delete": "Delete",
-  "edit": "Edit",
-  "export": {
-    "campaignLabel": "Campaign to export",
-    "csv_help": "CSV is the standard format. Use this unless you specifically need JSON.",
-    "errorIncomplete": "There was an error, CSV data incomplete.",
-    "errorPermission": "You do not have permission to export data for this organisation.",
-    "exportLabel": "Export",
-    "exportType": {
-      "activities": "Activities",
-      "activities_help": "Exports actions taken by users, such as signing, sharing, etc.",
-      "contacts": "Contacts",
-      "contacts_help": "Exports contact information only."
+    "Customise": "Customise",
+    "Fields": "Fields",
+    "Required": "Required",
+    "Show": "Show",
+    "Stats": "Stats",
+    "Switch to fill the details manually": "Switch to fill the details manually",
+    "Twitter Account": "Twitter Account",
+    "Used to fill the details of your organisation": "Used to fill the details of your organisation",
+    "Used to pre-fill name, description and logo of your organisation": "Used to pre-fill name, description and logo of your organisation",
+    "View your widget for {{org}}": "View your widget for {{org}}",
+    "You can register an new organisation to join the coalition": "You can register an new organisation to join the coalition",
+    "You can update your organisation's details": "You can update your organisation's details",
+    "action": {
+        "donate": "Donate",
+        "email": "Email",
+        "mail2target": "Mail to target",
+        "petition": "Petition",
+        "pledge": "Pledge",
+        "register": "Register",
+        "share": "Share on social media",
+        "signature": "Signature",
+        "twitter_click": "Tweet to target"
     },
-    "exporting": "Exporting",
-    "exportingWithCount": "Exporting {{count}}...",
-    "exportingWithErrors": "(no key for {{count}} actions)",
-    "gdpr": {
-      "double_opt_in": "Double opt-in",
-      "double_opt_in_help": "Supporters who confirmed their participation via email confirmation URL",
-      "opt_in": "Opt in",
-      "opt_in_help": "Supporters who chose opt-on on a widget ('Yes, I want to receive emails' radio button)",
-      "opt_out": "Opt out",
-      "opt_out_help": "Supporters who doesn't want to receive newsletter ('No, I do not want to receive emails' radio button on the widget or opt-out URL in the email."
-    },
-    "gdprLabel": "GDPR",
-    "json_help": "JSON format for advanced integrations.",
-    "keyLabel": "Load decryption keys",
-    "key_help": "If your data is encrypted, load the encryption key before export.",
-    "title": "Export member data"
-  },
-  "externalPartner": "only external partners",
-  "format": "Format",
-  "invite": {
-    "another": "Invite another team member",
+    "actions": "Actions",
+    "activePartners": "Active partners",
+    "activePartners.tooltip": "Number of partner organization with more than 20 supporters",
+    "addPetition": "Add petition",
+    "all": "All",
+    "campaignFromTemplate": "Add campaign from template",
+    "campaignsPageTitle": "Campaigns you manage or are a partner in",
+    "cancel": "Cancel",
+    "close": "Close",
+    "contact": "Contact",
+    "contactSupport": "contact support",
     "copied": "Copied!",
-    "copy": "Copy invitation URL",
-    "default": "You're invited to join the {{org}} account on the Fix the Status Quo dashboard.\n\nThis invitation will be valid for the next 24 hours. Please accept it as soon as possible.\n\nWe're excited to have you on board!",
-    "emailHelper": "We'll send an invitation email with a link to join right away.",
-    "messageLabel": "Personal message for the invitee",
-    "required": "Email address is required",
-    "roleLabel": "Select auth level",
-    "roles": {
-      "campaigner": {
-        "description": "Can view and manage actions, supporters, and campaign data. Cannot change organization settings or export data.",
-        "label": "Campaigner"
-      },
-      "coordinator": {
-        "description": "Can view supporter data but cannot create campaigns or manage settings, or export data.",
-        "label": "Coordinator"
-      },
-      "owner": {
-        "description": "Full administrative access. Can manage everything, including settings, campaigns, exports, and encryption.",
-        "label": "Owner"
-      },
-      "translator": {
-        "description": "Edit campaign text",
-        "label": "Translator"
-      }
+    "copy": "Copy to clipboard",
+    "country": "Country",
+    "countryHelper": "Helps us to map our supporters spread",
+    "countryRequired": "Country is required",
+    "create": "Create",
+    "createOrg": {
+        "intro": "The fastest is to start with the twitter account of your organisation (if you have several, pick one)",
+        "manual": "Switch to fill the details manually",
+        "noTwitter": "My organisation isn't on twitter"
     },
-    "sent": "Invitation sent to {{email}}",
-    "sentInstructions": "You can also share the link below directly:",
-    "subject": "Invitation to join {{org}} on the Fix the Status Quo dashboard",
-    "title": "Invite to join {{org}}",
-    "tooltip": "Note: Only 'owner' will be able to export the supporters data",
-    "translator": "Hi,\n\nWe’re reaching out to invite you to collaborate on translating and refining a campaign letter for your country. Your understanding of the local political context would be valuable — not just in translation, but in ensuring the message resonates effectively with supporters.\n\nThe letter is structured in multiple sections, each with several variants. Supporters will receive randomly assembled versions to maximize engagement and avoid being dismissed by recipients.\n\nAs soon as you have accepted the invitation, you will be able to access the letter [here]({{location}}). **Don’t forget to save after you’ve made your changes!**\n\nOnce your contributions are complete, please notify us and the coordinator so we can deploy the updates.\n\nWe appreciate your time and expertise — this is a shared effort to strengthen the campaign’s impact.\n\n**For security, your invitation access link will expire in 24 hours.**",
-    "translatorTitle": "Invite to join {{org}} as a translator"
-  },
-  "join": {
-    "goal": "How many people do you expect will take action via your website?",
-    "goalHelper": "This guess will only be seen by the coordinator… and we know it's hard to estimate",
-    "request": "Do you plan dedicated mailing to your supporters? Are you also planning social media activities, including paid advertising",
-    "requestHelper": "to help us plan this campaign"
-  },
-  "json": "JSON",
-  "onboarding": {
-    "done": "You will receive a confirmation message by email. You can already embed a test version of the <1>widget on your website</1>",
-    "intro": "To increase our impact, we need a broad coalition and we tried to make it as simple as possible to let you join it.",
-    "login": "Register as a user or login with your social media credentials or your email. It is your personal account, you will be able to set up your organisation after your register.",
-    "mailling": "Mailing list",
-    "maillingHelper": "By submitting this form, I agree to be added to the {{campaign}} mailing list. I can unsubscribe at any time.",
-    "organisation": {
-      "another": "Select another organisation",
-      "collectsEmail": "You do not have a newsletter and don't want to collect email addresses? (You will be able to hide this feature yourself on your website) Tick this box:",
-      "collectsEmailHelper": "I don't have a newsletter. I am sure I don't want a newsletter tick-box which collects email addresses that we can use afterwards.",
-      "crm": "What CRM software are you using?",
-      "doubleOptIn": "My supporters need to double opt in to receive newsletter",
-      "logged_in": "You are logged in under <b>{{orgName}}</b> organisation account",
-      "network": "My organisation is part of umbrella organisation...",
-      "networkHelper": "We welcome all organisations!",
-      "organisationHelper": "From which part of the family are you? We welcome all organisations!",
-      "remarks": "Any comments about the tool you want to tell us?",
-      "sectionTitle": "Organisation"
+    "csv": "CSV",
+    "delete": "Delete",
+    "description": "One line description",
+    "downloadCSV": "Download CSV",
+    "downloadCSWHelp": "Download partner data as CSV. Contact info only available for partners who joined via URL.",
+    "edit": "Edit",
+    "enterOrgUrl": "Enter your organisation's URL",
+    "export": {
+        "campaignDefault": "All campaigns",
+        "campaignLabel": "Campaign to export",
+        "csv_help": "CSV is the standard format. Use this unless you specifically need JSON.",
+        "errorIncomplete": "There was an error, CSV data incomplete.",
+        "errorPermission": "You do not have permission to export data for this organisation.",
+        "exportLabel": "Export",
+        "exportType": {
+            "activities": "Activities",
+            "activities_help": "Exports actions taken by users, such as signing, sharing, etc.",
+            "contacts": "Contacts",
+            "contacts_help": "Exports contact information only."
+        },
+        "exporting": "Exporting",
+        "exportingWithCount": "Exporting {{count}}...",
+        "exportingWithErrors": "(no key for {{count}} actions)",
+        "gdpr": {
+            "double_opt_in": "Double opt-in",
+            "double_opt_in_help": "Supporters who confirmed their participation via email confirmation URL",
+            "opt_in": "Opt in",
+            "opt_in_help": "Supporters who chose opt-on on a widget ('Yes, I want to receive emails' radio button)",
+            "opt_out": "Opt out",
+            "opt_out_help": "Supporters who doesn't want to receive newsletter ('No, I do not want to receive emails' radio button on the widget or opt-out URL in the email.",
+            "opt_out_required": "*Please indicate that you are aware of consequences",
+            "opt_out_warning": "I am aware that it is illegal to contact users that didn't explicitly give consent unless very limited exceptions."
+        },
+        "gdprLabel": "GDPR",
+        "json_help": "JSON format for advanced integrations.",
+        "keyLabel": "Load decryption keys",
+        "key_help": "If your data is encrypted, load the encryption key before export.",
+        "title": "Export member data"
     },
-    "thanks": "Thank you for joining this campaign",
-    "title": "Are you an organisation or social movement that wants to add this campaign on your site?",
-    "user": {
-      "country": "Your Country",
-      "emailAddress": "Your email address",
-      "jobTitle": "Job Title",
-      "name": "Your Name",
-      "phoneNumber": "Your phone number",
-      "phoneNumberHelper": "Including country code",
-      "sectionTitle": "Your contact details",
-      "socialAccount": "Your social media",
-      "socialAccountHelper": "On Twitter/Instagram/Linkedin"
+    "extend": "Request extension",
+    "extensionHint": "Clicking REQUEST EXTENSION will open your email client with a pre-filled message. Feel free to add any context, but please keep the campaign name and requested date so we can process your request.",
+    "externalPartner": "only external partners",
+    "extraSupporters": "Extra supporters",
+    "format": "Format",
+    "hasSupporters": "Has supporters",
+    "invalidUrl": "Please enter a valid URL",
+    "invite": {
+        "another": "Invite another team member",
+        "copied": "Copied!",
+        "copy": "Copy invitation URL",
+        "default": "You're invited to join the {{org}} account on the Fix the Status Quo dashboard.\n\nThis invitation will be valid for the next 24 hours. Please accept it as soon as possible.\n\nWe're excited to have you on board!",
+        "emailHelper": "We'll send an invitation email with a link to join right away.",
+        "messageLabel": "Personal message for the invitee",
+        "required": "Email address is required",
+        "roleLabel": "Select auth level",
+        "roles": {
+            "campaigner": {
+                "description": "Can view and manage actions, supporters, and campaign data. Cannot change organization settings or export data.",
+                "label": "Campaigner"
+            },
+            "coordinator": {
+                "description": "Can view supporter data but cannot create campaigns or manage settings, or export data.",
+                "label": "Coordinator"
+            },
+            "owner": {
+                "description": "Full administrative access. Can manage everything, including settings, campaigns, exports, and encryption.",
+                "label": "Owner"
+            },
+            "translator": {
+                "description": "Edit campaign text",
+                "label": "Translator"
+            }
+        },
+        "sent": "Invitation sent to {{email}}",
+        "sentInstructions": "You can also share the link below directly:",
+        "subject": "Invitation to join {{org}} on the Fix the Status Quo dashboard",
+        "title": "Invite to join {{org}}",
+        "tooltip": "Note: Only 'owner' will be able to export the supporters data",
+        "translator": "Hi,\n\nWe’re reaching out to invite you to collaborate on translating and refining a campaign letter for your country. Your understanding of the local political context would be valuable — not just in translation, but in ensuring the message resonates effectively with supporters.\n\nThe letter is structured in multiple sections, each with several variants. Supporters will receive randomly assembled versions to maximize engagement and avoid being dismissed by recipients.\n\nAs soon as you have accepted the invitation, you will be able to access the letter [here]({{location}}). **Don’t forget to save after you’ve made your changes!**\n\nOnce your contributions are complete, please notify us and the coordinator so we can deploy the updates.\n\nWe appreciate your time and expertise — this is a shared effort to strengthen the campaign’s impact.\n\n**For security, your invitation access link will expire in 24 hours.**",
+        "translatorTitle": "Invite to join {{org}} as a translator"
     },
-    "verify": "Your email  is not yet verified. Please check your email and click on the confirmation link to continue.",
-    "welcome": "Welcome to the partners' area for this campaign coordinated by {{coordinator}}"
-  },
-  "save": "Save",
-  "send": "Send",
-  "step": {
-    "create_org": "Create your organisation",
-    "done": "Take your widget",
-    "join_campaign": "Join the campaign",
-    "login": "Your account",
-    "verify": "Verify your email"
-  },
-  "supporters": "Supporters",
-  "widget": {
-    "edit_icon": "Settings for {{id}}",
-    "lang": "Language of the widget",
-    "stats_icon": "Stats for {{id}}"
-  }
+    "join": {
+        "goal": "How many people do you expect will take action via your website?",
+        "goalHelper": "This guess will only be seen by the coordinator… and we know it's hard to estimate",
+        "request": "Do you plan dedicated mailing to your supporters? Are you also planning social media activities, including paid advertising",
+        "requestHelper": "to help us plan this campaign"
+    },
+    "joinedAt": "Since",
+    "json": "JSON",
+    "languages": "Languages",
+    "mainLanguage": "Main language",
+    "mainLanguageHelper": "You will be able to choose different languages for your widgets",
+    "mineOnly": "only from my organisation",
+    "month": "Month",
+    "mttEnds": "MTT ends at: {{date}}",
+    "newEnd": "New end date",
+    "noPartnersMatch": "No partners match the selected filters.",
+    "onboarding": {
+        "done": "You will receive a confirmation message by email. You can already embed a test version of the <1>widget on your website</1>",
+        "embargo": "Embargo",
+        "embargoHelper": "I acknowledge that the campaign materials are strictly embargoed until further notice. I agree to NOT SHARING these materials with anyone outside of my organisation.",
+        "intro": "To increase our impact, we need a broad coalition and we tried to make it as simple as possible to let you join it.",
+        "login": "Register as a user or login with your social media credentials or your email. It is your personal account, you will be able to set up your organisation after your register.",
+        "mailling": "Mailing list",
+        "maillingHelper": "By submitting this form, I agree to be added to the {{campaign}} mailing list. I can unsubscribe at any time.",
+        "organisation": {
+            "another": "Select another organisation",
+            "collectsEmail": "You do not have a newsletter and don't want to collect email addresses? (You will be able to hide this feature yourself on your website) Tick this box:",
+            "collectsEmailHelper": "I don't have a newsletter. I am sure I don't want a newsletter tick-box which collects email addresses that we can use afterwards.",
+            "crm": "What CRM software are you using?",
+            "doubleOptIn": "My supporters need to double opt in to receive newsletter",
+            "logged_in": "You are logged in under <b>{{orgName}}</b> organisation account",
+            "network": "My organisation is part of umbrella organisation...",
+            "networkHelper": "We welcome all organisations!",
+            "organisationHelper": "From which part of the family are you? We welcome all organisations!",
+            "remarks": "Any comments about the tool you want to tell us?",
+            "sectionTitle": "Organisation"
+        },
+        "thanks": "Thank you for joining this campaign",
+        "title": "Are you an organisation or social movement that wants to add this campaign on your site?",
+        "user": {
+            "country": "Your Country",
+            "emailAddress": "Your email address",
+            "jobTitle": "Job Title",
+            "name": "Your Name",
+            "phoneNumber": "Your phone number",
+            "phoneNumberHelper": "Including country code",
+            "sectionTitle": "Your contact details",
+            "socialAccount": "Your social media",
+            "socialAccountHelper": "On Twitter/Instagram/Linkedin"
+        },
+        "verify": "Your email  is not yet verified. Please check your email and click on the confirmation link to continue.",
+        "warning": {
+            "is_coordinator": "You cannot join a campaign under **{{org}}**'s account, it is the coordinator of the **{{campaign}}**",
+            "is_member": "You are a member of the organisation **{{org}}** that runs this campaign!"
+        },
+        "welcome": "Welcome to the partners' area for this campaign coordinated by {{coordinator}}"
+    },
+    "orgDuplicateError": "Your organisation is already using Proca for another campaign. If you know the team member that has created it, ask them to invite you, otherwise",
+    "orgName": "Name of your organisation",
+    "organisation": "Organisation",
+    "other": "Other",
+    "partnerJoinLink": "Link for partners to join the campaign",
+    "partners": "partners",
+    "recentActions": "Actions in the past week",
+    "refreshMetadata": "Update your organisation's details",
+    "requestExtension": "Request MTT Extension for {{campaignName}}",
+    "save": "Save",
+    "send": "Send",
+    "startCampaign": "Start your campaign",
+    "startFromTemplate": "Start your campaign from template",
+    "step": {
+        "configure_org": "Your organisation",
+        "create_org": "Create your organisation",
+        "done": "Take your widget",
+        "join_campaign": "Join the campaign",
+        "login": "Your account",
+        "org_error": "Error",
+        "verify": "Verify your email"
+    },
+    "supporters": "Supporters",
+    "supporters.tooltip": "Total number of deduplicated actions",
+    "supportersHelp": "Number of unique, deduplicated supporters",
+    "topCampaignsTitle": "Most active campaigns",
+    "total": "Total",
+    "unusedOnly": "only unused widgets",
+    "website": "Website",
+    "websiteHelper": "Enter your organisation's website to get started",
+    "week": "Week",
+    "widget": {
+        "edit_icon": "Settings for {{id}}",
+        "lang": "Language of the widget",
+        "shareable": "Shareable link",
+        "stats_icon": "Stats for {{id}}",
+        "test": "Widget is in the test mode"
+    }
 }

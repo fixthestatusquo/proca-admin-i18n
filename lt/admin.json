@@ -1,140 +1,223 @@
 {
-  "action": {
-    "mail2target": "Tikslinis paštas",
-    "register": "Registruotis",
-    "share": "Dalytis socialinėje žiniasklaidoje"
-  },
-  "cancel": "Atšaukti",
-  "close": "Uždaryti",
-  "createOrg": {
-    "intro": "Greičiausia pradėti nuo savo organizacijos \"Twitter\" paskyros (jei turite kelias, pasirinkite vieną).",
-    "manual": "Perjungti, kad duomenis užpildytumėte rankiniu būdu",
-    "noTwitter": "Mano organizacija nėra prisijungusi prie \"Twitter"
-  },
-  "csv": "CSV",
-  "delete": "Ištrinti",
-  "edit": "Redaguoti",
-  "export": {
-    "campaignLabel": "Eksporto kampanija",
-    "csv_help": "CSV yra standartinis formatas. Naudokite jį, nebent jums reikia JSON.",
-    "errorIncomplete": "Įvyko klaida, CSV duomenys neišsamūs.",
-    "errorPermission": "Neturite leidimo eksportuoti šios organizacijos duomenis.",
-    "exportLabel": "Eksportuoti",
-    "exportType": {
-      "activities": "Veikla",
-      "activities_help": "Eksportuoja naudotojų atliktus veiksmus, pavyzdžiui, pasirašymą, bendrinimą ir pan.",
-      "contacts": "Kontaktai",
-      "contacts_help": "Eksportuojama tik kontaktinė informacija."
+    "Customise": "Pritaikykite",
+    "Fields": "Laukai",
+    "Required": "Reikalinga",
+    "Show": "Rodyti",
+    "Stats": "Statistika",
+    "Switch to fill the details manually": "Perjungti, kad duomenis užpildytumėte rankiniu būdu",
+    "Twitter Account": "\"Twitter\" paskyra",
+    "Used to fill the details of your organisation": "Naudojamas jūsų organizacijos duomenims užpildyti",
+    "Used to pre-fill name, description and logo of your organisation": "Naudojama iš anksto užpildyti organizacijos pavadinimą, aprašymą ir logotipą.",
+    "View your widget for {{org}}": "Peržiūrėkite savo valdiklį {{org}}",
+    "You can register an new organisation to join the coalition": "Galite užregistruoti naują organizaciją ir prisijungti prie koalicijos",
+    "You can update your organisation's details": "Galite atnaujinti savo organizacijos duomenis",
+    "action": {
+        "donate": "Paaukoti",
+        "email": "El. paštas",
+        "mail2target": "Tikslinis paštas",
+        "petition": "Peticija",
+        "pledge": "Pažadas",
+        "register": "Registruotis",
+        "share": "Dalytis socialinėje žiniasklaidoje",
+        "signature": "Parašas",
+        "twitter_click": "Tweet į tikslą"
     },
-    "exporting": "Eksportuoti",
-    "exportingWithCount": "Eksportas {{count}}...",
-    "exportingWithErrors": "(nėra {{count}} veiksmų klavišo)",
-    "gdpr": {
-      "double_opt_in": "Dvigubas prisijungimas",
-      "double_opt_in_help": "Rėmėjai, patvirtinę savo dalyvavimą el. pašto patvirtinimo URL adresu",
-      "opt_in": "Pasirinkti",
-      "opt_in_help": "Rėmėjai, kurie pasirinko opt-on valdiklyje (radijo mygtukas \"Taip, noriu gauti el. laiškus\").",
-      "opt_out": "Atsisakyti",
-      "opt_out_help": "Rėmėjai, kurie nenori gauti naujienlaiškių (\"Ne, nenoriu gauti el. laiškų\" radijo mygtukas valdiklyje arba atsisakymo URL el. laiške."
-    },
-    "gdprLabel": "BDAR",
-    "json_help": "JSON formatas išplėstinėms integracijoms.",
-    "keyLabel": "Įkelti dešifravimo raktus",
-    "key_help": "Jei duomenys yra užšifruoti, prieš eksportuodami įkelkite šifravimo raktą.",
-    "title": "Eksportuoti narių duomenis"
-  },
-  "externalPartner": "tik išorės partneriai",
-  "format": "Formatas",
-  "invite": {
-    "another": "Pakvieskite kitą komandos narį",
+    "actions": "Veiksmai",
+    "activePartners": "Aktyvūs partneriai",
+    "activePartners.tooltip": "Organizacijų partnerių, turinčių daugiau nei 20 rėmėjų, skaičius",
+    "addPetition": "Pridėti peticiją",
+    "all": "Visi",
+    "campaignFromTemplate": "Pridėti kampaniją iš šablono",
+    "campaignsPageTitle": "Kampanijos, kurias valdote arba kuriose esate partneris.",
+    "cancel": "Atšaukti",
+    "close": "Uždaryti",
+    "contact": "Susisiekite su",
+    "contactSupport": "kreipkitės į palaikymo tarnybą",
     "copied": "Nukopijuota!",
-    "copy": "Nukopijuokite kvietimo URL adresą",
-    "default": "Kviečiame prisijungti prie {{org}} paskyros prietaisų skydelyje \"Fix the Status Quo\".\n\nŠis kvietimas galios artimiausias 24 valandas. Prašome kuo greičiau jį priimti.\n\nDžiaugiamės galėdami jus priimti į savo gretas!",
-    "emailHelper": "Išsiųsime kvietimą el. paštu su nuoroda, kad galėtumėte iš karto prisijungti.",
-    "messageLabel": "Asmeninė žinutė kviečiamajam",
-    "required": "Būtina nurodyti el. pašto adresą",
-    "roleLabel": "Pasirinkite autentifikavimo lygį",
-    "roles": {
-      "campaigner": {
-        "description": "Galite peržiūrėti ir tvarkyti veiksmus, rėmėjus ir kampanijos duomenis. Negalima keisti organizacijos nustatymų ar eksportuoti duomenų.",
-        "label": "Kampanijos dalyvis"
-      },
-      "coordinator": {
-        "description": "Galite peržiūrėti rėmėjų duomenis, bet negalite kurti kampanijų, tvarkyti nustatymų ar eksportuoti duomenų.",
-        "label": "Koordinatorius"
-      },
-      "owner": {
-        "description": "Visiška administracinė prieiga. Galite valdyti viską, įskaitant nustatymus, kampanijas, eksportą ir šifravimą.",
-        "label": "Savininkas"
-      },
-      "translator": {
-        "description": "Redaguoti kampanijos tekstą",
-        "label": "Vertėjas"
-      }
+    "copy": "Kopijuoti į iškarpinę",
+    "country": "Šalis",
+    "countryHelper": "Padeda mums sudaryti rėmėjų paplitimo žemėlapį",
+    "countryRequired": "Reikia nurodyti šalį",
+    "create": "Sukurti",
+    "createOrg": {
+        "intro": "Greičiausia pradėti nuo savo organizacijos \"Twitter\" paskyros (jei turite kelias, pasirinkite vieną).",
+        "manual": "Perjungti, kad duomenis užpildytumėte rankiniu būdu",
+        "noTwitter": "Mano organizacija nėra prisijungusi prie \"Twitter"
     },
-    "sent": "Kvietimas išsiųstas {{email}}",
-    "sentInstructions": "Taip pat galite tiesiogiai dalytis toliau pateikta nuoroda:",
-    "subject": "Kvietimas prisijungti prie {{org}} \"Fix the Status Quo\" prietaisų skydelio",
-    "title": "Kvietimas prisijungti {{org}}",
-    "tooltip": "Pastaba: tik \"savininkas\" galės eksportuoti rėmėjų duomenis",
-    "translator": "Sveiki,\n\nkreipiamės į jus, norėdami pakviesti bendradarbiauti verčiant ir tobulinant jūsų šaliai skirtą kampanijos laišką. Jūsų vietos politinio konteksto supratimas būtų vertingas ne tik verčiant, bet ir užtikrinant, kad žinutė veiksmingai atsilieptų rėmėjams.\n\nLaišką sudaro kelios dalys, kurių kiekviena turi kelis variantus. Rėmėjai gaus atsitiktine tvarka surinktus variantus, kad kuo labiau įsitrauktų ir gavėjai jų neatmestų.\n\nKai tik priimsite kvietimą, galėsite susipažinti su laišku [čia]({{location}}). **Nepamirškite išsaugoti, kai padarysite pakeitimus!**\n\nAtlikę savo įnašus, praneškite mums ir koordinatoriui, kad galėtume įdiegti atnaujinimus.\n\nVertiname jūsų laiką ir žinias - tai bendros pastangos siekiant sustiprinti kampanijos poveikį.\n\n**Dėl saugumo jūsų kvietimo prieigos nuoroda nustos galioti po 24 valandų**.",
-    "translatorTitle": "Kvietimas prisijungti prie {{org}} kaip vertėjui"
-  },
-  "join": {
-    "goal": "Kiek žmonių, kaip tikitės, imsis veiksmų naudodamiesi jūsų svetaine?",
-    "goalHelper": "Šį spėjimą matys tik koordinatorius... ir mes žinome, kad tai sunku įvertinti.",
-    "request": "Ar planuojate specialius laiškus savo rėmėjams? Ar taip pat planuojate veiklą socialinėje žiniasklaidoje, įskaitant mokamą reklamą?",
-    "requestHelper": "padėti mums planuoti šią kampaniją"
-  },
-  "json": "JSON",
-  "onboarding": {
-    "done": "El. paštu gausite patvirtinimo pranešimą. Savo svetainėje jau galite įterpti bandomąją <1>paveiksliuko versiją</1>",
-    "intro": "Kad padidintume savo poveikį, mums reikia plačios koalicijos, todėl stengėmės padaryti taip, kad jums būtų kuo paprasčiau prie jos prisijungti.",
-    "login": "Užsiregistruokite kaip naudotojas arba prisijunkite naudodamiesi socialinės žiniasklaidos įgaliojimais arba el. paštu. Tai jūsų asmeninė paskyra, užsiregistravę galėsite nustatyti savo organizaciją.",
-    "mailling": "Pašto sąrašas",
-    "maillingHelper": "Pateikdamas šią formą sutinku būti įtrauktas į {{campaign}} adresatų sąrašą. Bet kuriuo metu galiu atsisakyti prenumeratos.",
-    "organisation": {
-      "another": "Pasirinkite kitą organizaciją",
-      "collectsEmail": "Neturite naujienlaiškio ir nenorite rinkti el. pašto adresų? (Šią funkciją galėsite patys paslėpti savo svetainėje) Pažymėkite šį langelį:",
-      "collectsEmailHelper": "Neturiu naujienlaiškio. Esu įsitikinęs, kad nenoriu, jog naujienlaiškio laukelyje būtų renkamas el. pašto adresas, kurį vėliau galėtume panaudoti.",
-      "crm": "Kokią CRM programinę įrangą naudojate?",
-      "doubleOptIn": "Mano rėmėjai turi du kartus prisijungti, kad gautų naujienlaiškį",
-      "logged_in": "Esate prisijungę prie <b>{{orgName}}</b> organizacijos paskyros.",
-      "network": "Mano organizacija yra skėtinės organizacijos dalis...",
-      "networkHelper": "Kviečiame visas organizacijas!",
-      "organisationHelper": "Iš kurios šeimos dalies esate? Laukiame visų organizacijų!",
-      "remarks": "Norite mums pasakyti kokių nors pastabų apie įrankį?",
-      "sectionTitle": "Organizacija"
+    "csv": "CSV",
+    "delete": "Ištrinti",
+    "description": "Vienos eilutės aprašymas",
+    "downloadCSV": "Atsisiųsti CSV",
+    "downloadCSWHelp": "Atsisiųskite partnerių duomenis kaip CSV. Kontaktinė informacija prieinama tik tiems partneriams, kurie prisijungė per URL.",
+    "edit": "Redaguoti",
+    "enterOrgUrl": "Įveskite savo organizacijos URL adresą",
+    "export": {
+        "campaignDefault": "Visos kampanijos",
+        "campaignLabel": "Eksporto kampanija",
+        "csv_help": "CSV yra standartinis formatas. Naudokite jį, nebent jums reikia JSON.",
+        "errorIncomplete": "Įvyko klaida, CSV duomenys neišsamūs.",
+        "errorPermission": "Neturite leidimo eksportuoti šios organizacijos duomenis.",
+        "exportLabel": "Eksportuoti",
+        "exportType": {
+            "activities": "Veikla",
+            "activities_help": "Eksportuoja naudotojų atliktus veiksmus, pavyzdžiui, pasirašymą, bendrinimą ir pan.",
+            "contacts": "Kontaktai",
+            "contacts_help": "Eksportuojama tik kontaktinė informacija."
+        },
+        "exporting": "Eksportuoti",
+        "exportingWithCount": "Eksportas {{count}}...",
+        "exportingWithErrors": "(nėra {{count}} veiksmų klavišo)",
+        "gdpr": {
+            "double_opt_in": "Dvigubas prisijungimas",
+            "double_opt_in_help": "Rėmėjai, patvirtinę savo dalyvavimą el. pašto patvirtinimo URL adresu",
+            "opt_in": "Pasirinkti",
+            "opt_in_help": "Rėmėjai, kurie pasirinko opt-on valdiklyje (radijo mygtukas \"Taip, noriu gauti el. laiškus\").",
+            "opt_out": "Atsisakyti",
+            "opt_out_help": "Rėmėjai, kurie nenori gauti naujienlaiškių (\"Ne, nenoriu gauti el. laiškų\" radijo mygtukas valdiklyje arba atsisakymo URL el. laiške.",
+            "opt_out_required": "*Prašome nurodyti, kad žinote apie pasekmes",
+            "opt_out_warning": "Žinau, kad neteisėta susisiekti su naudotojais, kurie nedavė aiškaus sutikimo, išskyrus labai ribotas išimtis."
+        },
+        "gdprLabel": "BDAR",
+        "json_help": "JSON formatas išplėstinėms integracijoms.",
+        "keyLabel": "Įkelti dešifravimo raktus",
+        "key_help": "Jei duomenys yra užšifruoti, prieš eksportuodami įkelkite šifravimo raktą.",
+        "title": "Eksportuoti narių duomenis"
     },
-    "thanks": "Dėkojame, kad prisijungėte prie šios kampanijos",
-    "title": "Ar esate organizacija arba socialinis judėjimas, norintis įtraukti šią kampaniją į savo svetainę?",
-    "user": {
-      "country": "Jūsų šalis",
-      "emailAddress": "Jūsų el. pašto adresas",
-      "jobTitle": "Darbo pavadinimas",
-      "name": "Jūsų vardas ir pavardė",
-      "phoneNumber": "Jūsų telefono numeris",
-      "phoneNumberHelper": "Įskaitant šalies kodą",
-      "sectionTitle": "Jūsų kontaktiniai duomenys",
-      "socialAccount": "Jūsų socialinė žiniasklaida",
-      "socialAccountHelper": "Twitter/Instagram/Linkedin"
+    "extend": "Prašymas pratęsti terminą",
+    "extensionHint": "Paspaudus REQUEST EXTENSION, atsidarys el. pašto programa su iš anksto užpildytu pranešimu. Laisvai pridėkite bet kokį kontekstą, bet prašome nepamiršti kampanijos pavadinimo ir prašomos datos, kad galėtume apdoroti jūsų prašymą.",
+    "externalPartner": "tik išorės partneriai",
+    "extraSupporters": "Papildomi rėmėjai",
+    "format": "Formatas",
+    "hasSupporters": "Turi rėmėjų",
+    "invalidUrl": "Įveskite galiojantį URL adresą",
+    "invite": {
+        "another": "Pakvieskite kitą komandos narį",
+        "copied": "Nukopijuota!",
+        "copy": "Nukopijuokite kvietimo URL adresą",
+        "default": "Kviečiame prisijungti prie {{org}} paskyros prietaisų skydelyje \"Fix the Status Quo\".\n\nŠis kvietimas galios artimiausias 24 valandas. Prašome kuo greičiau jį priimti.\n\nDžiaugiamės galėdami jus priimti į savo gretas!",
+        "emailHelper": "Išsiųsime kvietimą el. paštu su nuoroda, kad galėtumėte iš karto prisijungti.",
+        "messageLabel": "Asmeninė žinutė kviečiamajam",
+        "required": "Būtina nurodyti el. pašto adresą",
+        "roleLabel": "Pasirinkite autentifikavimo lygį",
+        "roles": {
+            "campaigner": {
+                "description": "Galite peržiūrėti ir tvarkyti veiksmus, rėmėjus ir kampanijos duomenis. Negalima keisti organizacijos nustatymų ar eksportuoti duomenų.",
+                "label": "Kampanijos dalyvis"
+            },
+            "coordinator": {
+                "description": "Galite peržiūrėti rėmėjų duomenis, bet negalite kurti kampanijų, tvarkyti nustatymų ar eksportuoti duomenų.",
+                "label": "Koordinatorius"
+            },
+            "owner": {
+                "description": "Visiška administracinė prieiga. Galite valdyti viską, įskaitant nustatymus, kampanijas, eksportą ir šifravimą.",
+                "label": "Savininkas"
+            },
+            "translator": {
+                "description": "Redaguoti kampanijos tekstą",
+                "label": "Vertėjas"
+            }
+        },
+        "sent": "Kvietimas išsiųstas {{email}}",
+        "sentInstructions": "Taip pat galite tiesiogiai dalytis toliau pateikta nuoroda:",
+        "subject": "Kvietimas prisijungti prie {{org}} \"Fix the Status Quo\" prietaisų skydelio",
+        "title": "Kvietimas prisijungti {{org}}",
+        "tooltip": "Pastaba: tik \"savininkas\" galės eksportuoti rėmėjų duomenis",
+        "translator": "Sveiki,\n\nkreipiamės į jus, norėdami pakviesti bendradarbiauti verčiant ir tobulinant jūsų šaliai skirtą kampanijos laišką. Jūsų vietos politinio konteksto supratimas būtų vertingas ne tik verčiant, bet ir užtikrinant, kad žinutė veiksmingai atsilieptų rėmėjams.\n\nLaišką sudaro kelios dalys, kurių kiekviena turi kelis variantus. Rėmėjai gaus atsitiktine tvarka surinktus variantus, kad kuo labiau įsitrauktų ir gavėjai jų neatmestų.\n\nKai tik priimsite kvietimą, galėsite susipažinti su laišku [čia]({{location}}). **Nepamirškite išsaugoti, kai padarysite pakeitimus!**\n\nAtlikę savo įnašus, praneškite mums ir koordinatoriui, kad galėtume įdiegti atnaujinimus.\n\nVertiname jūsų laiką ir žinias - tai bendros pastangos siekiant sustiprinti kampanijos poveikį.\n\n**Dėl saugumo jūsų kvietimo prieigos nuoroda nustos galioti po 24 valandų**.",
+        "translatorTitle": "Kvietimas prisijungti prie {{org}} kaip vertėjui"
     },
-    "verify": "Jūsų el. paštas dar nepatvirtintas. Patikrinkite savo el. paštą ir spustelėkite patvirtinimo nuorodą, kad galėtumėte tęsti.",
-    "welcome": "Sveiki atvykę į šios kampanijos partnerių sritį, kurią koordinuoja {{coordinator}}"
-  },
-  "save": "Išsaugoti",
-  "send": "Siųsti",
-  "step": {
-    "create_org": "Sukurkite savo organizaciją",
-    "done": "Paimkite savo valdiklį",
-    "join_campaign": "Prisijunkite prie kampanijos",
-    "login": "Jūsų paskyra",
-    "verify": "Patikrinkite savo el. pašto adresą"
-  },
-  "supporters": "Rėmėjai",
-  "widget": {
-    "edit_icon": "Nustatymai {{id}}",
-    "lang": "Valdiklio kalba",
-    "stats_icon": "Statistika {{id}}"
-  }
+    "join": {
+        "goal": "Kiek žmonių, kaip tikitės, imsis veiksmų naudodamiesi jūsų svetaine?",
+        "goalHelper": "Šį spėjimą matys tik koordinatorius... ir mes žinome, kad tai sunku įvertinti.",
+        "request": "Ar planuojate specialius laiškus savo rėmėjams? Ar taip pat planuojate veiklą socialinėje žiniasklaidoje, įskaitant mokamą reklamą?",
+        "requestHelper": "padėti mums planuoti šią kampaniją"
+    },
+    "joinedAt": "Nuo",
+    "json": "JSON",
+    "languages": "Kalbos",
+    "mainLanguage": "Pagrindinė kalba",
+    "mainLanguageHelper": "Galėsite pasirinkti skirtingas valdiklių kalbas",
+    "mineOnly": "tik iš mano organizacijos",
+    "month": "Mėnuo",
+    "mttEnds": "MTT baigiasi: {{date}}",
+    "newEnd": "Nauja pabaigos data",
+    "noPartnersMatch": "Nė vienas partneris neatitinka pasirinktų filtrų.",
+    "onboarding": {
+        "done": "El. paštu gausite patvirtinimo pranešimą. Savo svetainėje jau galite įterpti bandomąją <1>paveiksliuko versiją</1>",
+        "embargo": "Embargas",
+        "embargoHelper": "Pripažįstu, kad kampanijos medžiagai taikomas griežtas embargas iki tolesnio pranešimo. Sutinku nesidalyti šia medžiaga su niekuo už savo organizacijos ribų.",
+        "intro": "Kad padidintume savo poveikį, mums reikia plačios koalicijos, todėl stengėmės padaryti taip, kad jums būtų kuo paprasčiau prie jos prisijungti.",
+        "login": "Užsiregistruokite kaip naudotojas arba prisijunkite naudodamiesi socialinės žiniasklaidos įgaliojimais arba el. paštu. Tai jūsų asmeninė paskyra, užsiregistravę galėsite nustatyti savo organizaciją.",
+        "mailling": "Pašto sąrašas",
+        "maillingHelper": "Pateikdamas šią formą sutinku būti įtrauktas į {{campaign}} adresatų sąrašą. Bet kuriuo metu galiu atsisakyti prenumeratos.",
+        "organisation": {
+            "another": "Pasirinkite kitą organizaciją",
+            "collectsEmail": "Neturite naujienlaiškio ir nenorite rinkti el. pašto adresų? (Šią funkciją galėsite patys paslėpti savo svetainėje) Pažymėkite šį langelį:",
+            "collectsEmailHelper": "Neturiu naujienlaiškio. Esu įsitikinęs, kad nenoriu, jog naujienlaiškio laukelyje būtų renkamas el. pašto adresas, kurį vėliau galėtume panaudoti.",
+            "crm": "Kokią CRM programinę įrangą naudojate?",
+            "doubleOptIn": "Mano rėmėjai turi du kartus prisijungti, kad gautų naujienlaiškį",
+            "logged_in": "Esate prisijungę prie <b>{{orgName}}</b> organizacijos paskyros.",
+            "network": "Mano organizacija yra skėtinės organizacijos dalis...",
+            "networkHelper": "Kviečiame visas organizacijas!",
+            "organisationHelper": "Iš kurios šeimos dalies esate? Laukiame visų organizacijų!",
+            "remarks": "Norite mums pasakyti kokių nors pastabų apie įrankį?",
+            "sectionTitle": "Organizacija"
+        },
+        "thanks": "Dėkojame, kad prisijungėte prie šios kampanijos",
+        "title": "Ar esate organizacija arba socialinis judėjimas, norintis įtraukti šią kampaniją į savo svetainę?",
+        "user": {
+            "country": "Jūsų šalis",
+            "emailAddress": "Jūsų el. pašto adresas",
+            "jobTitle": "Darbo pavadinimas",
+            "name": "Jūsų vardas ir pavardė",
+            "phoneNumber": "Jūsų telefono numeris",
+            "phoneNumberHelper": "Įskaitant šalies kodą",
+            "sectionTitle": "Jūsų kontaktiniai duomenys",
+            "socialAccount": "Jūsų socialinė žiniasklaida",
+            "socialAccountHelper": "Twitter/Instagram/Linkedin"
+        },
+        "verify": "Jūsų el. paštas dar nepatvirtintas. Patikrinkite savo el. paštą ir spustelėkite patvirtinimo nuorodą, kad galėtumėte tęsti.",
+        "warning": {
+            "is_coordinator": "Negalite prisijungti prie kampanijos naudodamiesi **{{org}}** paskyra, tai yra **{{campaign}}** koordinatorius.",
+            "is_member": "Esate organizacijos **{{org}}**, kuri vykdo šią kampaniją, narys!"
+        },
+        "welcome": "Sveiki atvykę į šios kampanijos partnerių sritį, kurią koordinuoja {{coordinator}}"
+    },
+    "orgDuplicateError": "Jūsų organizacija jau naudoja \"Proca\" kitai kampanijai. Jei pažįstate ją sukūrusios komandos narį, paprašykite jo pakviesti jus.",
+    "orgName": "Jūsų organizacijos pavadinimas",
+    "organisation": "Organizacija",
+    "other": "Kita",
+    "partnerJoinLink": "Nuoroda partneriams, norintiems prisijungti prie kampanijos",
+    "partners": "partneriai",
+    "recentActions": "Praėjusios savaitės veiksmai",
+    "refreshMetadata": "Atnaujinkite savo organizacijos duomenis",
+    "requestExtension": "Prašymas dėl MTT pratęsimo {{campaignName}}",
+    "save": "Išsaugoti",
+    "send": "Siųsti",
+    "startCampaign": "Pradėkite kampaniją",
+    "startFromTemplate": "Pradėkite kampaniją nuo šablono",
+    "step": {
+        "configure_org": "Jūsų organizacija",
+        "create_org": "Sukurkite savo organizaciją",
+        "done": "Paimkite savo valdiklį",
+        "join_campaign": "Prisijunkite prie kampanijos",
+        "login": "Jūsų paskyra",
+        "org_error": "Klaida",
+        "verify": "Patikrinkite savo el. pašto adresą"
+    },
+    "supporters": "Rėmėjai",
+    "supporters.tooltip": "Bendras deduplikuotų veiksmų skaičius",
+    "supportersHelp": "Unikalių, išskaidytų rėmėjų skaičius",
+    "topCampaignsTitle": "Aktyviausios kampanijos",
+    "total": "Iš viso",
+    "unusedOnly": "tik nenaudojami valdikliai",
+    "website": "Interneto svetainė",
+    "websiteHelper": "Norėdami pradėti, įveskite savo organizacijos svetainę",
+    "week": "Savaitė",
+    "widget": {
+        "edit_icon": "Nustatymai {{id}}",
+        "lang": "Valdiklio kalba",
+        "shareable": "Dalijama nuoroda",
+        "stats_icon": "Statistika {{id}}",
+        "test": "Valdiklis yra bandymo režimu"
+    }
 }

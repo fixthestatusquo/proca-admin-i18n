@@ -1,134 +1,233 @@
 {
-  "action": {
-    "mail2target": "E-mail za cilj",
-    "register": "Registriraj se",
-    "share": "Dijeli na društvenim mrežama"
-  },
-  "cancel": "Odustani",
-  "close": "Zatvori",
-  "createOrg": {
-    "intro": "Najbrže je započeti s twitter računom tvoje organizacije (ako ih imaš nekoliko, odaberi jedan)",
-    "manual": "Prebaci na ručni unos podataka",
-    "noTwitter": "Moja organizacija nije na Twitteru"
-  },
-  "csv": "CSV",
-  "delete": "Izbriži",
-  "edit": "Uredi",
-  "export": {
-    "campaignLabel": "Kampanja za izvoz",
-    "csv_help": "CSV je standardni format. Koristi ga ukoliko ne trebaš JSON.",
-    "errorIncomplete": "Dogodila se greška, CSV podaci su nepotpuni.",
-    "errorPermission": "Nemaš dozvole za izvoz podataka za ovu organizaciju.",
-    "exportLabel": "Izvoz",
-    "exportType": {
-      "activities": "Aktivnosti",
-      "activities_help": "Izvozi radnje korisnika, kao što su potpisivanje, dijeljenje itd.",
-      "contacts": "Kontakti",
-      "contacts_help": "Izvozi samo podatke kontakata."
+    "Customise": "Prilagodi",
+    "Fields": "Polja",
+    "My organisation isn't on Twitter": "Moja organizacija nije na Twitteru",
+    "My organisation isn't on twitter": "Moja organizacija nije na Twitteru",
+    "Required": "Obavezno",
+    "Show": "Pokaži",
+    "Stats": "Statistika",
+    "Switch to fill the details manually": "Prebaci na ručni unos podataka",
+    "Twitter Account": "Twitter račun",
+    "Used to fill the details of your organisation": "Koristi se za unos podataka tvoje organizacije",
+    "Used to pre-fill name, description and logo of your organisation": "Koristi se za automatski unos imena, opisa i logotipa tvoje organizacije",
+    "View your widget for {{org}}": "Pogledaj svoj widget za {{org}}",
+    "You are also a member of {{org}}": "👋 Hej, stani! Ti si zaposlenik organizacije {{org}}, koji vodi ovu kampanju! Ne može joj se pridružiti i kao partner!",
+    "You are one of the coordinators of that campaign": "Ti si jedan koordinator/jedna kordinatorica te kampanje",
+    "You are registered for {{campaign}}": "Registriran/a si za {{campaign}}",
+    "You can register an new organisation to join the coalition": "Možeš registrirati novu organizaciju za pridruživanje koaliciji",
+    "You can update your organisation's details": "Podatke tvoje organizacije možeš aktualizirati",
+    "action": {
+        "donate": "Doniraj",
+        "email": "E-pošta",
+        "mail2target": "E-mail za cilj",
+        "petition": "Peticija",
+        "pledge": "Obećanje",
+        "register": "Registriraj se",
+        "share": "Dijeli na društvenim mrežama",
+        "signature": "Potpis",
+        "twitter_click": "Tweet za cilj"
     },
-    "exporting": "Izvoz",
-    "exportingWithCount": "Izvozi se {{count}} …",
-    "exportingWithErrors": "(nema ključa za {{count}} radnje)",
-    "gdpr": {
-      "double_opt_in": "Dvostruki pristanak",
-      "double_opt_in_help": "Podržavatelji koji su potvrdili svoje sudjelovanje putem URL-a za potvrdu e-mail adrese",
-      "opt_in": "Pristanak",
-      "opt_in_help": "Podržavatelji koji su dali pristanak u widgetu (gumb „Da, želim primati e-mail poruke”)",
-      "opt_out": "Odbijanje",
-      "opt_out_help": "Podržavatelji koji ne žele primati bilten (gumb „Ne, ne želim primati e-mail poruke”) u widgetu ili putem URL-a za odbijanje u e-mail poruci."
-    },
-    "gdprLabel": "GDPR",
-    "json_help": "JSON format za napredne integracije.",
-    "keyLabel": "Učitaj ključeve za dešifriranje",
-    "key_help": "Ako su tvoji podaci šifrirani, učitaj ključ za šifriranje prije izvoza.",
-    "title": "Izvezi podataka članova"
-  },
-  "externalPartner": "samo eksterni partneri",
-  "format": "Format",
-  "invite": {
-    "another": "Pozovi jednog drugog člana tima",
+    "actions": "Radnje",
+    "activePartners": "Aktivni partneri",
+    "activePartners.tooltip": "Broj partnerskih organizacija s više od 20 pristaša",
+    "addPetition": "Dodaj peticiju",
+    "all": "Sve",
+    "campaignFromTemplate": "Dodaj kampanju iz predloška",
+    "campaignsPageTitle": "Kampanje kojima upravljate ili ste njihov partner",
+    "cancel": "Odustani",
+    "close": "Zatvori",
+    "contact": "Kontakt",
+    "contactSupport": "kontakt podrške",
     "copied": "Kopirano!",
-    "copy": "Kopiraj URL pozivnice",
-    "default": "Pozvan/a si da se pridružiš {{org}} računu na nadzornoj ploči Fix the Status Quo.\n\nOva pozivnica vrijedi sljedeća 24 sata. Prihvati je što prije moguće.\n\nRadujemo se tvom pridruživanju!",
-    "emailHelper": "Odmah ćemo ti poslati e-mail s pozivnicom i poveznicom za pridruživanje.",
-    "messageLabel": "Osobna poruka za pozvanu osobu",
-    "required": "E-mail adresa se mora navesti",
-    "roleLabel": "Odaberi razinu autentifikacije",
-    "roles": {
-      "campaigner": {
-        "description": "Može pregledati i upravljati radnjama, podržavateljima i podacima kampanje. Ne može mijenjati postavke organizacije niti izvoziti podatke.",
-        "label": "Aktivist"
-      },
-      "coordinator": {
-        "description": "Može pregledati podatke o podržavateljima, ali ne može stvarati kampanje, upravljati postavkama ili izvoziti podatke.",
-        "label": "Koordinator"
-      },
-      "owner": {
-        "description": "Potpun administratorski pristup. Može upravljati svime, uključujući postavkama, kampanjama, izvozima i šifriranjem.",
-        "label": "Vlasnik"
-      },
-      "translator": {
-        "description": "Uredi tekst kampanje",
-        "label": "Prevoditelj"
-      }
+    "copy": "Kopiraj u međuspremnik",
+    "country": "Država",
+    "countryHelper": "Pomaže nam mapirati rasprostranjenost naših pristaša",
+    "countryRequired": "Zemlja je obavezna",
+    "create": "Stvori",
+    "createOrg": {
+        "intro": "Najbrže je započeti s twitter računom tvoje organizacije (ako ih imaš nekoliko, odaberi jedan)",
+        "manual": "Prebaci na ručni unos podataka",
+        "noTwitter": "Moja organizacija nije na Twitteru",
+        "related": "Iz kojeg si dijela obitelji?",
+        "relatedHelper": "Pozdravljamo sve organizacije!"
     },
-    "sent": "Pozivnica je poslana na {{email}}",
-    "sentInstructions": "Također možeš izravno dijeliti donju poveznicu:",
-    "subject": "Pozivnica za pridruživanje organizaciji {{org}} na nadzornoj ploči Fix the Status Quo",
-    "title": "Pozovi za pridruživanje organizaciji {{org}}",
-    "tooltip": "Napomena: Samo će „vlasnik” moći izvesti podatke podržavatelja",
-    "translator": "Zdravo,\n\nkontaktiramo te kako bismo te pozvali na suradnju u prevođenju i doradi pisma kampanje za tvoju zemlju. Tvoje razumijevanje lokalnog političkog konteksta je izuzetno vrijedno – ne samo za prijevod, već i za to da poruka dosegne podržavatelje na pravi način.\n\nPismo je podijeljeno u više dijelova, a svaki od njih sadrži nekoliko varijanti. Podržavatelji će primati slučajno sastavljene verzije kako bismo povećali angažman i izbjegli da se poruke ignoriraju.\n\nČim prihvatiš poziv, moći ćeš pristupiti pismu [ovdje]({{location}}). **Nemoj zaboraviti spremiti promjene nakon što ih uneseš!**\n\nKada završiš s unosom, obavijesti nas i koordinatora kako bismo mogli primijeniti nove verzije.\n\nZahvaljujemo ti na tvom vremenu i stručnosti – ovo je zajednički napor kako bismo osnažilli utjecaj kampanje.\n\n**Iz sigurnosnih razloga tvoja poveznica za pristup isteče za 24 sata.**",
-    "translatorTitle": "Pozovi za pridruživanje organizaciji {{org}} kao prevoditelj"
-  },
-  "join": {
-    "goal": "Koliko ljudi očekuješ da će nešto poduzeti putem tvoje web-stranice?",
-    "goalHelper": "Ovo nagađanje vidjet će samo koordinator … a znamo da je teško procijeniti",
-    "request": "Planiraš li slati namjenske poruke svojim pristašama? Planiraš li i aktivnosti na društvenim mrežama, uključujući plaćene oglase",
-    "requestHelper": "kako bi nam pomogao/la planirati ovu kampanju"
-  },
-  "json": "JSON",
-  "onboarding": {
-    "done": "Poruku potvrde primit ćeš putem e-maila. Testnu verziju <1>programčića već možeš ugraditi u svoju web-stranicu</1>",
-    "intro": "Da bismo povećali naš utjecaj, potrebna nam je široka koalicija i pokušali smo ti omogućiti najjednostavniji način za pridruživanje.",
-    "login": "Registriraj se kao korisnik ili se prijavi pomoću tvojih podataka za prijavu na društvene mreže ili pomoću tvoje e-mail adrese. To je tvoj osobni račun. Tvoju organizaciju možeš postaviti nakon registracije.",
-    "mailling": "Mailing lista",
-    "maillingHelper": "Slanjem ovog obrasca pristajem na dodavanje moje adrese u mailing listu kampanje {{campaign}}. Mogu se odjaviti u bilo kojem trenutku.",
-    "organisation": {
-      "another": "Odaberi jednu drugu organizaciju",
-      "collectsEmail": "Nemaš bilten i ne želiš prikupljati e-mail adrese? (Ovu ćeš značajku moći sakriti na svojoj web-stranici). Označi ovaj okvir:",
-      "collectsEmailHelper": "Nemam bilten. Siguran sam da ne želim potvrdni okvir biltena koji prikuplja e-mail adrese koje nakon toga možemo koristiti.",
-      "crm": "Koji softver za upravljanje odnosa s klijentima (CRM) koristiš?",
-      "doubleOptIn": "Moji podržavatelji moraju dvaput potvrditi za primanje biltena",
-      "logged_in": "Prijavljen/a si pod organizacijskim računom <b>{{orgName}}</b>",
-      "network": "Moja organizacija je pod pokroviteljstvom organizacije …",
-      "networkHelper": "Pozdravljamo sve organizacije!",
-      "organisationHelper": "Iz kojeg si dijela obitelji? Pozdravljamo sve organizacije!",
-      "remarks": "Želiš li nam javiti bilo koje komentare o alatu?",
-      "sectionTitle": "Organizacija"
+    "csv": "CSV",
+    "delete": "Izbriži",
+    "description": "Opis u jednoj rečenici",
+    "downloadCSV": "Preuzmi CSV",
+    "downloadCSWHelp": "Preuzmite podatke partnera kao CSV. Podaci o kontaktima dostupni su samo za partnere koji su se pridružili putem URL-a.",
+    "edit": "Uredi",
+    "enterOrgUrl": "Unesite URL svoje organizacije",
+    "export": {
+        "campaignDefault": "Sve kampanje",
+        "campaignLabel": "Kampanja za izvoz",
+        "csv_help": "CSV je standardni format. Koristi ga ukoliko ne trebaš JSON.",
+        "errorIncomplete": "Dogodila se greška, CSV podaci su nepotpuni.",
+        "errorPermission": "Nemaš dozvole za izvoz podataka za ovu organizaciju.",
+        "exportLabel": "Izvoz",
+        "exportType": {
+            "activities": "Aktivnosti",
+            "activities_help": "Izvozi radnje korisnika, kao što su potpisivanje, dijeljenje itd.",
+            "contacts": "Kontakti",
+            "contacts_help": "Izvozi samo podatke kontakata."
+        },
+        "exporting": "Izvoz",
+        "exportingWithCount": "Izvozi se {{count}} …",
+        "exportingWithErrors": "(nema ključa za {{count}} radnje)",
+        "gdpr": {
+            "double_opt_in": "Dvostruki pristanak",
+            "double_opt_in_help": "Podržavatelji koji su potvrdili svoje sudjelovanje putem URL-a za potvrdu e-mail adrese",
+            "opt_in": "Pristanak",
+            "opt_in_help": "Podržavatelji koji su dali pristanak u widgetu (gumb „Da, želim primati e-mail poruke”)",
+            "opt_out": "Odbijanje",
+            "opt_out_help": "Podržavatelji koji ne žele primati bilten (gumb „Ne, ne želim primati e-mail poruke”) u widgetu ili putem URL-a za odbijanje u e-mail poruci.",
+            "opt_out_required": "*Označi da poznaš posljedice",
+            "opt_out_warning": "Znam da je nezakonito kontaktirati korisnike koji nisu dali izričitu suglasnost, osim u vrlo ograničenim iznimkama."
+        },
+        "gdprLabel": "GDPR",
+        "json_help": "JSON format za napredne integracije.",
+        "keyLabel": "Učitaj ključeve za dešifriranje",
+        "key_help": "Ako su tvoji podaci šifrirani, učitaj ključ za šifriranje prije izvoza.",
+        "title": "Izvezi podataka članova"
     },
-    "thanks": "Hvala ti što si se pridružio/la ovoj kampanji",
-    "title": "Jesi li organizacija ili društveni pokret koji ovu kampanju želi dodati na tvoju web-stranicu?",
-    "user": {
-      "country": "Tvoja zemlja",
-      "emailAddress": "Tvoja e-mail adresa",
-      "jobTitle": "Naziv radnog mjesta",
-      "name": "Tvoje ime",
-      "phoneNumber": "Tvoj telefonski broj",
-      "phoneNumberHelper": "Uključujući pozivni broj zemlje",
-      "sectionTitle": "Tvoji podaci za kontaktiranje",
-      "socialAccount": "Tvoji društveni mediji",
-      "socialAccountHelper": "Na Twitteru/Instagramu/Linkedinu"
+    "extend": "Zatraži produženje",
+    "extensionHint": "Klikom na ZAHJEV ZA PRODUŽENJE otvorit će se vaš klijent e-pošte s unaprijed popunjenom porukom. Slobodno dodajte bilo kakav kontekst, ali molimo vas da zadržite naziv kampanje i traženi datum kako bismo mogli obraditi vaš zahtjev.",
+    "externalPartner": "samo eksterni partneri",
+    "extraSupporters": "Dodatni navijači",
+    "format": "Format",
+    "hasSupporters": "Ima pristalice",
+    "invalidUrl": "Upišite valjanu URL adresu",
+    "invite": {
+        "another": "Pozovi jednog drugog člana tima",
+        "copied": "Kopirano!",
+        "copy": "Kopiraj URL pozivnice",
+        "default": "Pozvan/a si da se pridružiš {{org}} računu na nadzornoj ploči Fix the Status Quo.\n\nOva pozivnica vrijedi sljedeća 24 sata. Prihvati je što prije moguće.\n\nRadujemo se tvom pridruživanju!",
+        "emailHelper": "Odmah ćemo ti poslati e-mail s pozivnicom i poveznicom za pridruživanje.",
+        "message": "Hej, za ovu kampanju trebamo **tebe**. Možeš li joj se pridružiti?",
+        "messageLabel": "Osobna poruka za pozvanu osobu",
+        "required": "E-mail adresa se mora navesti",
+        "roleLabel": "Odaberi razinu autentifikacije",
+        "roles": {
+            "campaigner": {
+                "description": "Može pregledati i upravljati radnjama, podržavateljima i podacima kampanje. Ne može mijenjati postavke organizacije niti izvoziti podatke.",
+                "label": "Aktivist"
+            },
+            "coordinator": {
+                "description": "Može pregledati podatke o podržavateljima, ali ne može stvarati kampanje, upravljati postavkama ili izvoziti podatke.",
+                "label": "Koordinator"
+            },
+            "owner": {
+                "description": "Potpun administratorski pristup. Može upravljati svime, uključujući postavkama, kampanjama, izvozima i šifriranjem.",
+                "label": "Vlasnik"
+            },
+            "translator": {
+                "description": "Uredi tekst kampanje",
+                "label": "Prevoditelj"
+            }
+        },
+        "sent": "Pozivnica je poslana na {{email}}",
+        "sentInstructions": "Također možeš izravno dijeliti donju poveznicu:",
+        "subject": "Pozivnica za pridruživanje organizaciji {{org}} na nadzornoj ploči Fix the Status Quo",
+        "title": "Pozovi za pridruživanje organizaciji {{org}}",
+        "tooltip": "Napomena: Samo će „vlasnik” moći izvesti podatke podržavatelja",
+        "translator": "Zdravo,\n\nkontaktiramo te kako bismo te pozvali na suradnju u prevođenju i doradi pisma kampanje za tvoju zemlju. Tvoje razumijevanje lokalnog političkog konteksta je izuzetno vrijedno – ne samo za prijevod, već i za to da poruka dosegne podržavatelje na pravi način.\n\nPismo je podijeljeno u više dijelova, a svaki od njih sadrži nekoliko varijanti. Podržavatelji će primati slučajno sastavljene verzije kako bismo povećali angažman i izbjegli da se poruke ignoriraju.\n\nČim prihvatiš poziv, moći ćeš pristupiti pismu [ovdje]({{location}}). **Nemoj zaboraviti spremiti promjene nakon što ih uneseš!**\n\nKada završiš s unosom, obavijesti nas i koordinatora kako bismo mogli primijeniti nove verzije.\n\nZahvaljujemo ti na tvom vremenu i stručnosti – ovo je zajednički napor kako bismo osnažilli utjecaj kampanje.\n\n**Iz sigurnosnih razloga tvoja poveznica za pristup isteče za 24 sata.**",
+        "translatorTitle": "Pozovi za pridruživanje organizaciji {{org}} kao prevoditelj"
     },
-    "verify": "Tvoja e-mail adresa još nije potvrđena. Za nastavak provjeri svoju e-poštu i pritisni poveznicu za potvrdu.",
-    "welcome": "Dobro došao, dobro došla u područje partnera za ovu kampanju koju koordinira {{coordinator}}"
-  },
-  "save": "Spremi",
-  "send": "Pošalji",
-  "step": {
-    "create_org": "Stvori svoju organizaciju",
-    "done": "Preuzmi svoj programčić",
-    "join_campaign": "Pridruži se kampanji",
-    "login": "Tvoj račun",
-    "verify": "Potvrdi tvoju e-mail adresu"
-  }
+    "join": {
+        "embargo": "Potvrđujem da su materijali kampanje do daljnjega pod strogim embargom. Slažem se s time da NE DIJELIM ove materijale s bilo kim izvan moje organizacije",
+        "goal": "Koliko ljudi očekuješ da će nešto poduzeti putem tvoje web-stranice?",
+        "goalHelper": "Ovo nagađanje vidjet će samo koordinator … a znamo da je teško procijeniti",
+        "mailingList": "Slanjem ovog obrasca pristajem na dodavanje moje adrese u koordinacijsku mailing listu kampanje {{campaign}}. Mogu se odjaviti u bilo kojem trenutku",
+        "request": "Planiraš li slati namjenske poruke svojim pristašama? Planiraš li i aktivnosti na društvenim mrežama, uključujući plaćene oglase",
+        "requestHelper": "kako bi nam pomogao/la planirati ovu kampanju"
+    },
+    "joinedAt": "Od",
+    "json": "JSON",
+    "languages": "Jezici",
+    "mainLanguage": "Glavni jezik",
+    "mainLanguageHelper": "Moći ćete odabrati različite jezike za svoje widgete",
+    "mineOnly": "samo od moje organizacije",
+    "month": "Mjesec",
+    "mttEnds": "MTT završava u: {{date}}",
+    "newEnd": "Novi datum završetka",
+    "noPartnersMatch": "Nijedan partner ne odgovara odabranim filtrima.",
+    "onboarding": {
+        "done": "Poruku potvrde primit ćeš putem e-maila. Testnu verziju <1>programčića već možeš ugraditi u svoju web-stranicu</1>",
+        "embargo": "Embargo",
+        "embargoHelper": "Potvrđujem da su materijali kampanje pod strogim embargom do daljnjega. Slažem se da NEĆU DIJELITI ove materijale s bilo kim izvan moje organizacije.",
+        "intro": "Da bismo povećali naš utjecaj, potrebna nam je široka koalicija i pokušali smo ti omogućiti najjednostavniji način za pridruživanje.",
+        "login": "Registriraj se kao korisnik ili se prijavi pomoću tvojih podataka za prijavu na društvene mreže ili pomoću tvoje e-mail adrese. To je tvoj osobni račun. Tvoju organizaciju možeš postaviti nakon registracije.",
+        "mailling": "Mailing lista",
+        "maillingHelper": "Slanjem ovog obrasca pristajem na dodavanje moje adrese u mailing listu kampanje {{campaign}}. Mogu se odjaviti u bilo kojem trenutku.",
+        "organisation": {
+            "another": "Odaberi jednu drugu organizaciju",
+            "collectsEmail": "Nemaš bilten i ne želiš prikupljati e-mail adrese? (Ovu ćeš značajku moći sakriti na svojoj web-stranici). Označi ovaj okvir:",
+            "collectsEmailHelper": "Nemam bilten. Siguran sam da ne želim potvrdni okvir biltena koji prikuplja e-mail adrese koje nakon toga možemo koristiti.",
+            "crm": "Koji softver za upravljanje odnosa s klijentima (CRM) koristiš?",
+            "doubleOptIn": "Moji podržavatelji moraju dvaput potvrditi za primanje biltena",
+            "logged_in": "Prijavljen/a si pod organizacijskim računom <b>{{orgName}}</b>",
+            "network": "Moja organizacija je pod pokroviteljstvom organizacije …",
+            "networkHelper": "Pozdravljamo sve organizacije!",
+            "organisationHelper": "Iz kojeg si dijela obitelji? Pozdravljamo sve organizacije!",
+            "remarks": "Želiš li nam javiti bilo koje komentare o alatu?",
+            "sectionTitle": "Organizacija"
+        },
+        "thanks": "Hvala ti što si se pridružio/la ovoj kampanji",
+        "title": "Jesi li organizacija ili društveni pokret koji ovu kampanju želi dodati na tvoju web-stranicu?",
+        "user": {
+            "country": "Tvoja zemlja",
+            "emailAddress": "Tvoja e-mail adresa",
+            "jobTitle": "Naziv radnog mjesta",
+            "name": "Tvoje ime",
+            "phoneNumber": "Tvoj telefonski broj",
+            "phoneNumberHelper": "Uključujući pozivni broj zemlje",
+            "sectionTitle": "Tvoji podaci za kontaktiranje",
+            "socialAccount": "Tvoji društveni mediji",
+            "socialAccountHelper": "Na Twitteru/Instagramu/Linkedinu"
+        },
+        "verify": "Tvoja e-mail adresa još nije potvrđena. Za nastavak provjeri svoju e-poštu i pritisni poveznicu za potvrdu.",
+        "warning": {
+            "is_coordinator": "Ne možeš se pridružiti kampanji pod računom organizacije **{{org}}**. To je račun koordinatora kampanje **{{campaign}}**",
+            "is_member": "Član si organizacije **{{org}}** koja vodi ovu kampanju!",
+            "is_partner": "👋 Hej stani! Već jesi partner u ovoj kampanji! Nema smisla da joj se ponovo pridružiš!"
+        },
+        "welcome": "Dobro došao, dobro došla u područje partnera za ovu kampanju koju koordinira {{coordinator}}"
+    },
+    "orgDuplicateError": "Vaša organizacija već koristi Proca za drugu kampanju. Ako znate člana tima koji ju je stvorio, zamolite ga da vas pozove, inače",
+    "orgName": "Naziv vaše organizacije",
+    "organisation": "Organizacija",
+    "other": "Ostalo",
+    "partnerJoinLink": "Poveznica za partnere da se pridruže kampanji",
+    "partners": "partneri",
+    "recentActions": "Radnje u proteklom tjednu",
+    "refreshMetadata": "Ažurirajte podatke vaše organizacije",
+    "requestExtension": "Zatražite MTT ekstenziju za {{campaignName}}",
+    "save": "Spremi",
+    "send": "Pošalji",
+    "startCampaign": "Pokrenite svoju kampanju",
+    "startFromTemplate": "Pokrenite svoju kampanju iz predloška",
+    "step": {
+        "configure_org": "Tvoja organizacija",
+        "create_org": "Stvori svoju organizaciju",
+        "done": "Preuzmi svoj programčić",
+        "join_campaign": "Pridruži se kampanji",
+        "login": "Tvoj račun",
+        "org_error": "Greška",
+        "verify": "Potvrdi tvoju e-mail adresu"
+    },
+    "supporters": "Pristalice",
+    "supporters.tooltip": "Ukupni broj dedupliciranih radnji",
+    "supportersHelp": "Broj jedinstvenih, dedupliciranih podupiratelja",
+    "topCampaignsTitle": "Najaktivnije kampanje",
+    "total": "Ukupno",
+    "unusedOnly": "samo nekorišteni widgeti",
+    "website": "Web stranica",
+    "websiteHelper": "Započnite upisom web-stranicu svoje organizacije",
+    "week": "Tjedan",
+    "widget": {
+        "edit_icon": "Postavke za {{id}}",
+        "lang": "Jezik widgeta",
+        "stats_icon": "Statistike za {{id}}",
+        "test": "Widget je u testnom modusu"
+    }
 }
