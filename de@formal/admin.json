@@ -38,7 +38,7 @@
     "contact": "Kontakt",
     "contactSupport": "Kontakt zur Unterstützung",
     "copied": "Kopiert!",
-    "copy": "In die Zwischenablage kopieren",
+    "copy": "Kopieren",
     "country": "Land",
     "countryHelper": "Hilft uns dabei, die Verbreitung unserer Anhänger zu kartieren",
     "countryRequired": "Land ist erforderlich",
@@ -85,12 +85,12 @@
         "json_help": "JSON-Format für erweiterte Integrationen.",
         "keyLabel": "Entschlüsselungsschlüssel laden",
         "key_help": "Wenn Ihre Daten verschlüsselt sind, laden Sie den Verschlüsselungsschlüssel vor dem Export.",
-        "title": "Mitgliederdaten exportieren"
+        "title": "Mitgliederdaten herunterladen"
     },
     "extend": "Verlängerung beantragen",
     "extensionHint": "Wenn Sie auf VERLÄNGERUNG ANFORDERN klicken, öffnet sich Ihr E-Mail-Programm mit einer vorausgefüllten Nachricht. Fügen Sie ruhig einen beliebigen Kontext hinzu, aber geben Sie bitte den Namen der Kampagne und das gewünschte Datum an, damit wir Ihre Anfrage bearbeiten können.",
     "externalPartner": "nur externe Partner",
-    "extraSupporters": "Extra Unterstützer",
+    "extraSupporters": "Offline- oder externe Unterstützer",
     "format": "Format",
     "hasSupporters": "Hat Unterstützer",
     "invalidUrl": "Bitte geben Sie eine gültige URL ein",
@@ -147,7 +147,7 @@
     "noPartnersMatch": "Keine Partner entsprechen den ausgewählten Filtern.",
     "onboarding": {
         "done": "Sie erhalten eine Bestätigungsmail. Sie können bereits eine Testversion des <1>Widgets auf Ihrer Website einbetten</1>",
-        "embargo": "Embargo",
+        "embargo": "Ich nehme zur Kenntnis, dass für die Kampagnenmaterialien bis auf Weiteres ein striktes Veröffentlichungsverbot gilt. Ich verpflichte mich, diese Materialien NICHT an Personen außerhalb meiner Organisation weiterzugeben.",
         "embargoHelper": "Ich erkenne an, dass die Materialien der Kampagne bis auf Weiteres unter strengem Embargo stehen. Ich stimme zu, diese Materialien NICHT an Personen außerhalb meiner Organisation weiterzugeben.",
         "intro": "Um unsere Wirkung zu verstärken, brauchen wir eine breite Koalition, und wir haben versucht, es so einfach wie möglich zu machen, damit Sie sich ihr anschliessen können.",
         "login": "Registrieren Sie sich als Benutzer oder melden Sie sich mit Ihren Zugangsdaten für soziale Medien oder Ihrer E-Mail an. Es handelt sich um Ihr persönliches Konto. Nach Ihrer Registrierung können Sie Ihre Organisation einrichten.",
